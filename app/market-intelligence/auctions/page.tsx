@@ -472,7 +472,7 @@ export default function AuctionsPage() {
                             (auction) => (
                               <tr
                                 key={auction.id}
-                                className="border-b border-white/[0.07] text-[11px] transition hover:bg-white/[0.025]"
+                                className="border-b border-white/[0.07] text-[11px] transition "
                               >
                                 <td className="whitespace-nowrap px-5 py-4 font-medium text-white/90">
                                   {auction.date}{" "}
@@ -526,12 +526,12 @@ export default function AuctionsPage() {
                                                   FALLBACK_CAR_IMAGE;
                                               }
                                             }}
-                                            className="h-full w-full object-cover object-center transition duration-300 group-hover:scale-105"
+                                            className="h-full w-full object-cover object-center transition duration-300 "
                                           />
 
                                           <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
 
-                                          <div className="pointer-events-none absolute bottom-0 left-0 right-0 truncate px-1.5 pb-1 text-[6px] font-semibold text-white/90 opacity-0 transition duration-200 group-hover:opacity-100">
+                                          <div className="pointer-events-none absolute bottom-0 left-0 right-0 truncate px-1.5 pb-1 text-[6px] font-semibold text-white/90">
                                             {vehicle.name}
                                           </div>
                                         </div>
@@ -883,7 +883,7 @@ function KpiCard({ title, value, description, change, image, imageAlt }: {
   return (
     <div className="group overflow-hidden rounded-xl border border-white/15 bg-[#10171b] shadow-[0_8px_24px_rgba(0,0,0,0.15)]">
       <div className="relative h-28 overflow-hidden border-b border-white/10">
-        <Image src={image} alt={imageAlt} fill sizes="(min-width:1280px) 20vw, (min-width:768px) 50vw, 100vw" className="object-cover transition-transform duration-500 motion-safe:group-hover:scale-105" />
+        <Image src={image} alt={imageAlt} fill sizes="(min-width:1280px) 20vw, (min-width:768px) 50vw, 100vw" className="object-cover transition-transform duration-500 " />
         <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-[#10171b]/60 to-transparent" />
       </div>
       <div className="p-5">

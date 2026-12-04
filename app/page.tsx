@@ -803,7 +803,7 @@ export default function HomePage() {
                 <img
                   src="/images/how-it-works/how-it-works-hero.JPG"
                   alt="AI Sales Assistant"
-                  className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"
+                  className="h-full w-full object-cover transition duration-500 "
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#031016] via-[#031016]/20 to-transparent" />
               </div>
@@ -871,7 +871,7 @@ export default function HomePage() {
                 <img
                   src="/images/how-it-works/feature-vehicle-market-analysis.JPG"
                   alt="Market Intelligence"
-                  className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"
+                  className="h-full w-full object-cover transition duration-500 "
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#031016] via-[#031016]/20 to-transparent" />
               </div>
@@ -940,7 +940,7 @@ export default function HomePage() {
                 <img
                   src="/images/home/home-hero-car.png"
                   alt="Complete AutoSalesAI"
-                  className="h-full w-full object-cover object-center transition duration-500 group-hover:scale-[1.03]"
+                  className="h-full w-full object-cover object-center transition duration-500 "
                 />
 
                 <div className="absolute inset-0 bg-gradient-to-t from-[#100c02] via-[#100c02]/20 to-transparent" />
@@ -1018,7 +1018,7 @@ export default function HomePage() {
               <img
                 src="/images/how-it-works/how-it-works-hero.JPG"
                 alt=""
-                className="absolute inset-0 h-full w-full object-cover object-center opacity-90 transition-transform duration-500 group-hover:scale-[1.035]"
+                className="absolute inset-0 h-full w-full object-cover object-center opacity-90 transition-transform duration-500 "
               />
 
               <div className="absolute inset-0 bg-gradient-to-r from-black/82 via-black/38 to-black/5" />
@@ -1055,7 +1055,7 @@ export default function HomePage() {
               <img
                 src="/images/how-it-works/real-inventory.png"
                 alt=""
-                className="absolute inset-0 h-full w-full object-cover object-center opacity-90 transition-transform duration-500 group-hover:scale-[1.035]"
+                className="absolute inset-0 h-full w-full object-cover object-center opacity-90 transition-transform duration-500 "
               />
 
               <div className="absolute inset-0 bg-gradient-to-r from-[#001018]/90 via-black/35 to-black/5" />
@@ -1098,7 +1098,7 @@ export default function HomePage() {
               <img
                 src="/images/pricing/higher-margins.png"
                 alt=""
-                className="absolute inset-0 h-full w-full object-cover object-center opacity-90 transition-transform duration-500 group-hover:scale-[1.035]"
+                className="absolute inset-0 h-full w-full object-cover object-center opacity-90 transition-transform duration-500 "
               />
 
               <div className="absolute inset-0 bg-gradient-to-r from-black/86 via-[#130d00]/38 to-black/5" />
@@ -1139,7 +1139,7 @@ export default function HomePage() {
               <img
                 src="/images/home/home-hero-car.png"
                 alt=""
-                className="absolute inset-0 h-full w-full object-cover object-center opacity-88 transition-transform duration-500 group-hover:scale-[1.035]"
+                className="absolute inset-0 h-full w-full object-cover object-center opacity-88 transition-transform duration-500 "
               />
 
               <div className="absolute inset-0 bg-gradient-to-r from-[#001018]/90 via-black/35 to-black/5" />
@@ -1409,14 +1409,14 @@ function HeroPhotoBenefit({
   text: string;
 }) {
   return (
-    <div className="group overflow-hidden rounded-[12px] border border-white/15 bg-black/65 transition duration-300 hover:-translate-y-1 hover:border-[#F5B800]/70">
+    <div className="group overflow-hidden rounded-[12px] border border-white/15 bg-black/65 transition duration-300  ">
       <div className="relative h-[92px] overflow-hidden">
         <Image
           src={image}
           alt={title}
           fill
           sizes="(max-width: 768px) 50vw, 20vw"
-          className="object-cover transition duration-500 group-hover:scale-[1.05]"
+          className="object-cover transition duration-500 "
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/15 to-transparent" />
       </div>
@@ -1444,13 +1444,13 @@ function PhotoMetric({
   subtitle: string;
 }) {
   return (
-    <div className="group relative min-h-[145px] overflow-hidden rounded-[12px] border border-white/10 bg-black transition duration-300 hover:-translate-y-1 hover:border-[#F5B800]/70">
+    <div className="group relative min-h-[145px] overflow-hidden rounded-[12px] border border-white/10 bg-black transition duration-300  ">
       <Image
         src={image}
         alt={title}
         fill
         sizes="(max-width: 768px) 50vw, 16vw"
-        className="object-cover transition duration-500 group-hover:scale-[1.05]"
+        className="object-cover transition duration-500 "
       />
 
       <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-black/5" />
@@ -1508,14 +1508,14 @@ function HowImageStep({
   footer: string;
 }) {
   return (
-    <div className="group relative overflow-hidden rounded-[14px] border border-white/15 bg-[#05090b] transition duration-300 hover:-translate-y-1 hover:border-[#F5B800]/70">
+    <div className="group relative overflow-hidden rounded-[14px] border border-white/15 bg-[#05090b] transition duration-300  ">
 
       <div className="relative h-[150px] overflow-hidden">
         <Image
           src={image}
           alt={title}
           fill
-          className="object-cover transition duration-500 group-hover:scale-[1.04]"
+          className="object-cover transition duration-500 "
         />
 
         <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black/10" />
@@ -1550,7 +1550,7 @@ function HowTrustImageCard({
   text: string;
 }) {
   return (
-    <div className="group relative overflow-hidden rounded-[16px] border border-white/15 bg-[#050708] shadow-[0_14px_45px_rgba(0,0,0,0.35)] transition duration-300 hover:-translate-y-1 hover:border-[#F5B800]/70">
+    <div className="group relative overflow-hidden rounded-[16px] border border-white/15 bg-[#050708] shadow-[0_14px_45px_rgba(0,0,0,0.35)] transition duration-300  ">
 
       <div className="relative h-[175px] overflow-hidden">
         <Image
@@ -1558,7 +1558,7 @@ function HowTrustImageCard({
           alt={title}
           fill
           sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 25vw"
-          className="object-cover transition duration-500 group-hover:scale-[1.04]"
+          className="object-cover transition duration-500 "
         />
 
         <div className="absolute inset-0 bg-gradient-to-t from-[#050708] via-transparent to-transparent" />
@@ -1566,7 +1566,7 @@ function HowTrustImageCard({
 
       <div className="relative min-h-[130px] px-6 pb-6 pt-4">
 
-        <div className="mb-4 h-[2px] w-12 bg-[#F5B800] transition-all duration-300 group-hover:w-20" />
+        <div className="mb-4 h-[2px] w-12 bg-[#F5B800] transition-all duration-300 " />
 
         <h3 className="text-[20px] font-bold tracking-[-0.025em] text-white">
           {title}

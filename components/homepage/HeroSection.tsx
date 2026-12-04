@@ -153,12 +153,12 @@ export default function HeroSection() {
             <div className="mt-5 grid grid-cols-3 gap-2.5">
               {["Vehicle details", "Book viewing", "Finance options"].map(
                 (item) => (
-                  <button
+                  <div
                     key={item}
-                    className="rounded-md border border-brand-gold/70 px-2 py-3 text-[11px] font-semibold text-brand-gold transition hover:bg-brand-gold hover:text-black"
+                    className="rounded-md border border-brand-gold/70 px-2 py-3 text-[11px] font-semibold text-brand-gold"
                   >
                     {item}
-                  </button>
+                  </div>
                 )
               )}
             </div>

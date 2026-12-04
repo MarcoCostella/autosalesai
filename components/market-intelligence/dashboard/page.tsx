@@ -482,7 +482,7 @@ export default function MarketDashboardPage() {
             {vehicles.map((vehicle) => (
               <article
                 key={vehicle.vehicle}
-                className="overflow-hidden rounded-lg border border-[#302d24] bg-[#101214] transition duration-200 hover:-translate-y-0.5 hover:border-[#66571e]"
+                className="overflow-hidden rounded-lg border border-[#302d24] bg-[#101214] transition duration-200  "
               >
                 <div className="relative h-[150px] overflow-hidden bg-[#171717]">
                   <img

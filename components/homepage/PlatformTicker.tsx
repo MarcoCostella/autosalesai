@@ -343,9 +343,6 @@ export default function PlatformTicker() {
           will-change: transform;
         }
 
-        .platform-ticker-track:hover {
-          animation-play-state: paused;
-        }
 
         @keyframes platformTicker {
           0% {

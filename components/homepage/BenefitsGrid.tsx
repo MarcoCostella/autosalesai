@@ -82,7 +82,7 @@ export default function BenefitsGrid() {
           {problems.map((problem) => (
             <article
               key={problem.title}
-              className="group flex min-h-[520px] flex-col overflow-hidden rounded-[22px] border border-brand-gold/40 bg-[#080808] transition-all duration-300 hover:-translate-y-1 hover:border-brand-gold/75 hover:shadow-[0_18px_60px_rgba(212,175,55,0.12)]"
+              className="group flex min-h-[520px] flex-col overflow-hidden rounded-[22px] border border-brand-gold/40 bg-[#080808] transition-all duration-300   "
             >
               {/* Image */}
               <div className="relative h-[205px] shrink-0 overflow-hidden">
@@ -91,7 +91,7 @@ export default function BenefitsGrid() {
                   alt={problem.title}
                   fill
                   sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
-                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.035]"
+                  className="object-cover transition-transform duration-700 ease-out "
                 />
 
                 {/* Fade image into body */}

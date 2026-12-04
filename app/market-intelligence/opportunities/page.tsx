@@ -329,7 +329,7 @@ export default function OpportunitiesPage() {
                 {opportunities.map((opportunity) => (
                   <tr
                     key={opportunity.id}
-                    className="border-b border-[#242424] transition last:border-b-0 hover:bg-[#131513]"
+                    className="border-b border-[#242424] transition last:border-b-0 "
                   >
                     <td className="px-3 py-3">
                       <div className="flex h-9 w-9 items-center justify-center rounded-full border border-[#68c72e] text-[10px] font-semibold text-[#80e044]">
