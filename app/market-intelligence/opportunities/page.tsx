@@ -30,7 +30,7 @@ function DecisionBadge({
   if (decision === "REVIEW") {
     return (
       <span
-        className={`${base} border-[#735e1d] bg-[#241d08] text-[#d4af37]`}
+        className={`${base} border-[#00BDF2] bg-[#241d08] text-[#00BDF2]`}
       >
         REVIEW
       </span>
@@ -149,7 +149,7 @@ export default function OpportunitiesPage() {
 
           <button
             type="button"
-            className="rounded-md border border-[#d4af37] bg-[#d4af37] px-5 py-2.5 text-[10px] font-semibold text-black transition hover:brightness-110"
+            className="rounded-md border border-[#00BDF2] bg-[#00BDF2] px-5 py-2.5 text-[10px] font-semibold text-black transition hover:brightness-110"
           >
             Save View
           </button>
@@ -161,7 +161,7 @@ export default function OpportunitiesPage() {
             <button
               key={filter}
               type="button"
-              className="flex h-9 items-center gap-3 rounded-md border border-[#42391a] bg-[#0e1011] px-3 text-[9px] text-[#bcbcbc] transition hover:border-[#d4af37]"
+              className="flex h-9 items-center gap-3 rounded-md border border-[#00BDF2] bg-[#0e1011] px-3 text-[9px] text-[#bcbcbc] transition hover:border-[#00BDF2]"
             >
               <span>{filter}</span>
               <ChevronDownIcon />
@@ -188,7 +188,7 @@ export default function OpportunitiesPage() {
           {opportunities.map((opportunity) => (
             <article
               key={opportunity.id}
-              className="overflow-hidden rounded-xl border border-[#d4af37]/55 bg-[linear-gradient(145deg,#121415_0%,#0c0e0f_100%)]"
+              className="overflow-hidden rounded-xl border border-[#00BDF2]/55 bg-[linear-gradient(145deg,#121415_0%,#0c0e0f_100%)]"
             >
               <div className="p-4">
 
@@ -235,7 +235,7 @@ export default function OpportunitiesPage() {
                     <div className="text-[7px] uppercase tracking-[0.12em] text-[#666]">
                       Max Bid
                     </div>
-                    <div className="mt-1 text-[11px] font-semibold text-[#d4af37]">
+                    <div className="mt-1 text-[11px] font-semibold text-[#00BDF2]">
                       {formatMoney(opportunity.recommendedMaxBid)}
                     </div>
                   </div>
@@ -296,7 +296,7 @@ export default function OpportunitiesPage() {
 
                   <Link
                     href={`/market-intelligence/opportunities/${opportunity.id}`}
-                    className="flex h-9 flex-1 items-center justify-center rounded-md border border-[#66571d] bg-[#151307] text-[8px] font-semibold uppercase tracking-[0.12em] text-[#d4af37] transition hover:border-[#d4af37] hover:bg-[#211c08]"
+                    className="flex h-9 flex-1 items-center justify-center rounded-md border border-[#00BDF2] bg-[#0b202a] text-[8px] font-semibold uppercase tracking-[0.12em] text-[#00BDF2] transition hover:border-[#00BDF2] hover:bg-[#0b202a]"
                   >
                     View Analysis
                   </Link>
@@ -308,7 +308,7 @@ export default function OpportunitiesPage() {
         </section>
 
         {/* TABLE */}
-        <section className="mt-3 hidden overflow-hidden rounded-xl border border-[#d4af37]/65 bg-[#0d0f10] md:block">
+        <section className="mt-3 hidden overflow-hidden rounded-xl border border-[#00BDF2]/65 bg-[#0d0f10] md:block">
           <div className="overflow-x-auto">
             <table className="w-full min-w-[1280px] border-collapse">
               <thead>
@@ -403,7 +403,7 @@ export default function OpportunitiesPage() {
                         href={`/market-intelligence/opportunities/${opportunity.id}`}
                         aria-label={`View ${opportunity.vehicle}`}
                         title={`View ${opportunity.vehicle}`}
-                        className="inline-flex h-8 w-8 items-center justify-center rounded-md border border-[#66571d] text-[#d4af37] transition hover:border-[#d4af37] hover:bg-[#211c08]"
+                        className="inline-flex h-8 w-8 items-center justify-center rounded-md border border-[#00BDF2] text-[#00BDF2] transition hover:border-[#00BDF2] hover:bg-[#0b202a]"
                       >
                         <EyeIcon />
                       </Link>
@@ -428,8 +428,8 @@ export default function OpportunitiesPage() {
                   type="button"
                   className={
                     pageNumber === 1
-                      ? "flex h-8 w-8 items-center justify-center rounded-md bg-[#d4af37] text-[9px] font-semibold text-black"
-                      : "flex h-8 w-8 items-center justify-center rounded-md border border-[#333] text-[9px] text-[#aaa] transition hover:border-[#d4af37]"
+                      ? "flex h-8 w-8 items-center justify-center rounded-md bg-[#00BDF2] text-[9px] font-semibold text-black"
+                      : "flex h-8 w-8 items-center justify-center rounded-md border border-[#333] text-[9px] text-[#aaa] transition hover:border-[#00BDF2]"
                   }
                 >
                   {pageNumber}

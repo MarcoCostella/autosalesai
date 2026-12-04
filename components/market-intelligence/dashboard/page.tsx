@@ -305,7 +305,7 @@ export default function MarketDashboardPage() {
 
             <button
               type="button"
-              className="flex h-10 items-center gap-2 rounded-md border border-[#d4af37] bg-[#d4af37] px-5 text-[11px] font-semibold text-black shadow-[0_4px_18px_rgba(212,175,55,0.16)] transition hover:brightness-110"
+              className="flex h-10 items-center gap-2 rounded-md border border-[#00BDF2] bg-[#00BDF2] px-5 text-[11px] font-semibold text-black shadow-[0_4px_18px_rgba(0,189,242,0.16)] transition hover:brightness-110"
             >
               <RefreshIcon />
               Refresh
@@ -318,10 +318,10 @@ export default function MarketDashboardPage() {
           {kpis.map((item) => (
             <article
               key={item.label}
-              className="rounded-xl border border-[#302d24] bg-[linear-gradient(145deg,#141617_0%,#0e1011_100%)] px-5 py-5 shadow-[0_8px_30px_rgba(0,0,0,0.16)]"
+              className="rounded-xl border border-[#00BDF2] bg-[linear-gradient(145deg,#141617_0%,#0e1011_100%)] px-5 py-5 shadow-[0_8px_30px_rgba(0,0,0,0.16)]"
             >
               <div className="flex items-center gap-3">
-                <div className="text-[#d4af37]">
+                <div className="text-[#00BDF2]">
                   <KpiIcon type={item.icon} />
                 </div>
 
@@ -348,7 +348,7 @@ export default function MarketDashboardPage() {
         </section>
 
         {/* AUCTIONS */}
-        <section className="mt-4 rounded-xl border border-[#302d24] bg-[linear-gradient(145deg,#121415_0%,#0c0e0f_100%)] p-4">
+        <section className="mt-4 rounded-xl border border-[#00BDF2] bg-[linear-gradient(145deg,#121415_0%,#0c0e0f_100%)] p-4">
           <div className="mb-4 flex items-center justify-between">
             <h2 className="text-[13px] font-semibold text-white">
               Opportunities by Auction
@@ -363,7 +363,7 @@ export default function MarketDashboardPage() {
             {auctions.map((auction) => (
               <article
                 key={auction.name}
-                className="rounded-lg border border-[#302d24] bg-[#101214] p-5"
+                className="rounded-lg border border-[#00BDF2] bg-[#101214] p-5"
               >
                 <div className="flex items-center gap-3">
                   <div className="flex h-[38px] items-center gap-3">
@@ -412,12 +412,12 @@ export default function MarketDashboardPage() {
             ))}
 
             {/* DONUT */}
-            <div className="flex min-h-[205px] items-center justify-center gap-8 rounded-lg border border-[#302d24] bg-[#101214] p-5">
+            <div className="flex min-h-[205px] items-center justify-center gap-8 rounded-lg border border-[#00BDF2] bg-[#101214] p-5">
               <div
                 className="relative flex h-[142px] w-[142px] shrink-0 items-center justify-center rounded-full"
                 style={{
                   background:
-                    "conic-gradient(#3b82f6 0deg 133deg,#7557d8 133deg 237deg,#d4af37 237deg 360deg)",
+                    "conic-gradient(#3b82f6 0deg 133deg,#7557d8 133deg 237deg,#00BDF2 237deg 360deg)",
                 }}
               >
                 <div className="flex h-[92px] w-[92px] flex-col items-center justify-center rounded-full bg-[#0c0e0f]">
@@ -451,7 +451,7 @@ export default function MarketDashboardPage() {
                 </div>
 
                 <div className="grid grid-cols-[10px_1fr_35px_50px] items-center gap-2 text-[9px]">
-                  <span className="h-2 w-2 rounded-sm bg-[#d4af37]" />
+                  <span className="h-2 w-2 rounded-sm bg-[#00BDF2]" />
                   <span className="text-[#c7c7c7]">Dealer Auction</span>
                   <span className="text-right text-[#bbbbbb]">34%</span>
                   <span className="text-right text-[#747474]">
@@ -464,7 +464,7 @@ export default function MarketDashboardPage() {
         </section>
 
         {/* TOP OPPORTUNITIES */}
-        <section className="mt-4 rounded-xl border border-[#302d24] bg-[linear-gradient(145deg,#121415_0%,#0c0e0f_100%)] p-4">
+        <section className="mt-4 rounded-xl border border-[#00BDF2] bg-[linear-gradient(145deg,#121415_0%,#0c0e0f_100%)] p-4">
           <div className="mb-4 flex items-center justify-between">
             <h2 className="text-[13px] font-semibold text-white">
               Top 5 Opportunities
@@ -472,7 +472,7 @@ export default function MarketDashboardPage() {
 
             <a
               href="/market-intelligence/opportunities"
-              className="rounded-md border border-[#78651d] px-4 py-2 text-[9px] font-semibold text-[#d4af37] transition hover:bg-[#1d1909]"
+              className="rounded-md border border-[#00BDF2] px-4 py-2 text-[9px] font-semibold text-[#00BDF2] transition hover:bg-[#0b202a]"
             >
               View all opportunities
             </a>
@@ -482,7 +482,7 @@ export default function MarketDashboardPage() {
             {vehicles.map((vehicle) => (
               <article
                 key={vehicle.vehicle}
-                className="overflow-hidden rounded-lg border border-[#302d24] bg-[#101214] transition duration-200  "
+                className="overflow-hidden rounded-lg border border-[#00BDF2] bg-[#101214] transition duration-200  "
               >
                 <div className="relative h-[150px] overflow-hidden bg-[#171717]">
                   <img
@@ -500,7 +500,7 @@ export default function MarketDashboardPage() {
                   <button
                     type="button"
                     aria-label={`Add ${vehicle.vehicle} to watchlist`}
-                    className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full border border-[#66551d] bg-black/70 text-[#d4af37]"
+                    className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full border border-[#00BDF2] bg-black/70 text-[#00BDF2]"
                   >
                     <HeartIcon />
                   </button>
@@ -528,7 +528,7 @@ export default function MarketDashboardPage() {
 
                     <button
                       type="button"
-                      className="rounded-md border border-[#806b1d] px-3 py-2 text-[9px] font-semibold text-[#d4af37] transition hover:bg-[#211c08]"
+                      className="rounded-md border border-[#00BDF2] px-3 py-2 text-[9px] font-semibold text-[#00BDF2] transition hover:bg-[#0b202a]"
                     >
                       Bid Now
                     </button>

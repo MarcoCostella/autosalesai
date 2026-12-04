@@ -249,13 +249,13 @@ export default function MarketSidebar({onOpenAssistant}:{onOpenAssistant?:()=>vo
                 className={[
                   "flex h-[45px] items-center gap-3 rounded-lg px-3 text-[12px] transition",
                   active
-                    ? "border border-[#3d3316] bg-[#211c0d] font-semibold text-[#d4af37]"
+                    ? "border border-[#00BDF2] bg-[#0b202a] font-semibold text-[#00BDF2]"
                     : "border border-transparent text-[#b3b3b3] hover:bg-[#111315] hover:text-white",
                 ].join(" ")}
               >
                 <Icon
                   className={
-                    active ? "text-[#d4af37]" : "text-[#7d7d7d]"
+                    active ? "text-[#00BDF2]" : "text-[#7d7d7d]"
                   }
                 />
                 {name}

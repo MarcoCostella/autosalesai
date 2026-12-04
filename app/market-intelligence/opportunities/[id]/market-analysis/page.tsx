@@ -40,21 +40,21 @@ export default async function MarketAnalysisPage({
         <div className="flex items-center justify-between">
           <Link
             href={`/market-intelligence/opportunities/${vehicle.id}`}
-            className="text-[10px] text-[#9d9d9d] transition hover:text-[#d4af37]"
+            className="text-[10px] text-[#9d9d9d] transition hover:text-[#00BDF2]"
           >
             ← Back to vehicle
           </Link>
 
           <button
             type="button"
-            className="rounded-md border border-[#6f5d1f] px-4 py-2 text-[9px] font-semibold text-[#d4af37] transition hover:bg-[#211c08]"
+            className="rounded-md border border-[#00BDF2] px-4 py-2 text-[9px] font-semibold text-[#00BDF2] transition hover:bg-[#0b202a]"
           >
             Export Report
           </button>
         </div>
 
         {/* TABS */}
-        <nav className="mt-5 flex gap-8 overflow-x-auto border-b border-[#302d24]">
+        <nav className="mt-5 flex gap-8 overflow-x-auto border-b border-[#00BDF2]">
           <Link
             href={`/market-intelligence/opportunities/${vehicle.id}`}
             className="whitespace-nowrap pb-4 text-[9px] text-[#8d8d8d] transition hover:text-white"
@@ -62,7 +62,7 @@ export default async function MarketAnalysisPage({
             OVERVIEW
           </Link>
 
-          <span className="whitespace-nowrap border-b-2 border-[#d4af37] pb-4 text-[9px] font-semibold text-[#d4af37]">
+          <span className="whitespace-nowrap border-b-2 border-[#00BDF2] pb-4 text-[9px] font-semibold text-[#00BDF2]">
             MARKET ANALYSIS
           </span>
 
@@ -103,7 +103,7 @@ export default async function MarketAnalysisPage({
 
         {/* KPI CARDS */}
         <section className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-2 xl:grid-cols-4">
-          <article className="rounded-xl border border-[#d4af37]/65 bg-[#101214] p-3 xl:p-5">
+          <article className="rounded-xl border border-[#00BDF2]/65 bg-[#101214] p-3 xl:p-5">
             <div className="text-[8px] text-[#777]">
               AT Retail
             </div>
@@ -117,7 +117,7 @@ export default async function MarketAnalysisPage({
             </div>
           </article>
 
-          <article className="rounded-xl border border-[#d4af37]/65 bg-[#101214] p-3 xl:p-5">
+          <article className="rounded-xl border border-[#00BDF2]/65 bg-[#101214] p-3 xl:p-5">
             <div className="text-[8px] text-[#777]">
               Days to Sell
             </div>
@@ -131,7 +131,7 @@ export default async function MarketAnalysisPage({
             </div>
           </article>
 
-          <article className="rounded-xl border border-[#d4af37]/65 bg-[#101214] p-3 xl:p-5">
+          <article className="rounded-xl border border-[#00BDF2]/65 bg-[#101214] p-3 xl:p-5">
             <div className="text-[8px] text-[#777]">
               Market Score
             </div>
@@ -145,7 +145,7 @@ export default async function MarketAnalysisPage({
             </div>
           </article>
 
-          <article className="rounded-xl border border-[#d4af37]/65 bg-[#101214] p-3 xl:p-5">
+          <article className="rounded-xl border border-[#00BDF2]/65 bg-[#101214] p-3 xl:p-5">
             <div className="text-[8px] text-[#777]">
               Price Position
             </div>
@@ -163,7 +163,7 @@ export default async function MarketAnalysisPage({
         {/* ANALYSIS GRID */}
         <section className="mt-4 grid gap-4 xl:grid-cols-[1.05fr_1.05fr_1fr_1fr]">
           {/* PRICE POSITION */}
-          <article className="rounded-xl border border-[#d4af37]/65 bg-[#101214] p-5">
+          <article className="rounded-xl border border-[#00BDF2]/65 bg-[#101214] p-5">
             <h2 className="text-[12px] font-semibold text-white">
               Price Position
             </h2>
@@ -184,7 +184,7 @@ export default async function MarketAnalysisPage({
               <div className="relative h-3 rounded-full bg-[#252525]">
                 <div className="absolute left-[5%] top-0 h-3 w-[52%] rounded-l-full bg-[#3d7fd4]" />
 
-                <div className="absolute left-[57%] top-0 h-3 w-[25%] rounded-r-full bg-[#d4af37]" />
+                <div className="absolute left-[57%] top-0 h-3 w-[25%] rounded-r-full bg-[#00BDF2]" />
 
                 <div className="absolute left-[57%] top-[-5px] h-6 w-px bg-white" />
               </div>
@@ -232,7 +232,7 @@ export default async function MarketAnalysisPage({
           </article>
 
           {/* DAYS TO SELL */}
-          <article className="rounded-xl border border-[#d4af37]/65 bg-[#101214] p-5">
+          <article className="rounded-xl border border-[#00BDF2]/65 bg-[#101214] p-5">
             <h2 className="text-[12px] font-semibold text-white">
               Days to Sell Analysis
             </h2>
@@ -242,7 +242,7 @@ export default async function MarketAnalysisPage({
                 ● This Vehicle
               </span>
 
-              <span className="text-[#d4af37]">
+              <span className="text-[#00BDF2]">
                 ● Market Average
               </span>
             </div>
@@ -277,7 +277,7 @@ export default async function MarketAnalysisPage({
                 <polyline
                   points="25,38 130,65 235,88 340,92 470,122"
                   fill="none"
-                  stroke="#d4af37"
+                  stroke="#00BDF2"
                   strokeWidth="3"
                 />
 
@@ -304,7 +304,7 @@ export default async function MarketAnalysisPage({
                           cx={x}
                           cy={yGold}
                           r="4"
-                          fill="#d4af37"
+                          fill="#00BDF2"
                         />
                       </g>
                     );
@@ -323,7 +323,7 @@ export default async function MarketAnalysisPage({
           </article>
 
           {/* COMPARABLES */}
-          <article className="rounded-xl border border-[#d4af37]/65 bg-[#101214] p-5">
+          <article className="rounded-xl border border-[#00BDF2]/65 bg-[#101214] p-5">
             <div className="flex items-start justify-between">
               <div>
                 <h2 className="text-[12px] font-semibold text-white">
@@ -335,7 +335,7 @@ export default async function MarketAnalysisPage({
                 </div>
               </div>
 
-              <span className="text-[8px] text-[#d4af37]">
+              <span className="text-[8px] text-[#00BDF2]">
                 View all →
               </span>
             </div>
@@ -384,7 +384,7 @@ export default async function MarketAnalysisPage({
           </article>
 
           {/* MARKET INSIGHTS */}
-          <article className="rounded-xl border border-[#d4af37]/65 bg-[#101214] p-5">
+          <article className="rounded-xl border border-[#00BDF2]/65 bg-[#101214] p-5">
             <h2 className="text-[12px] font-semibold text-white">
               Market Insights
             </h2>

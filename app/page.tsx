@@ -1,3 +1,4 @@
+import PricingPlans from "@/components/homepage/PricingPlans";
 import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
@@ -591,11 +592,11 @@ export default function HomePage() {
           {/* BUY SMARTER / SELL SMARTER JOURNEY */}
           <div className="mt-4 hidden grid-cols-7 gap-3 xl:grid">
 
-            <div className="col-span-4 flex items-center rounded-[10px] border border-[#F5B800]/25 bg-[#F5B800]/[0.04] px-5 py-3">
-              <div className="h-2 w-2 shrink-0 rounded-full bg-[#F5B800] shadow-[0_0_12px_rgba(245,184,0,0.65)]" />
+            <div className="col-span-4 flex items-center rounded-[10px] border border-[#00BDF2]/25 bg-[#00BDF2]/[0.04] px-5 py-3">
+              <div className="h-2 w-2 shrink-0 rounded-full bg-[#00BDF2] shadow-[0_0_12px_rgba(0,189,242,0.65)]" />
 
               <div className="ml-3">
-                <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-[#F5B800]">
+                <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-[#00BDF2]">
                   Buy Smarter
                 </p>
                 <p className="mt-0.5 text-[11px] text-white/50">
@@ -603,18 +604,18 @@ export default function HomePage() {
                 </p>
               </div>
 
-              <div className="mx-5 h-px flex-1 bg-gradient-to-r from-[#F5B800]/45 to-transparent" />
+              <div className="mx-5 h-px flex-1 bg-gradient-to-r from-[#00BDF2]/45 to-transparent" />
 
               <p className="text-[9px] font-bold uppercase tracking-[0.14em] text-white/35">
                 Source → Analyse → Decide → Retail
               </p>
             </div>
 
-            <div className="col-span-3 flex items-center rounded-[10px] border border-cyan-400/25 bg-cyan-400/[0.04] px-5 py-3">
-              <div className="h-2 w-2 shrink-0 rounded-full bg-cyan-400 shadow-[0_0_12px_rgba(34,211,238,0.65)]" />
+            <div className="col-span-3 flex items-center rounded-[10px] border border-[#F5B800]/25 bg-[#F5B800]/[0.04] px-5 py-3">
+              <div className="h-2 w-2 shrink-0 rounded-full bg-[#F5B800] shadow-[0_0_12px_rgba(245,184,0,0.65)]" />
 
               <div className="ml-3">
-                <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-cyan-400">
+                <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-[#F5B800]">
                   Sell Smarter
                 </p>
                 <p className="mt-0.5 text-[11px] text-white/50">
@@ -622,7 +623,7 @@ export default function HomePage() {
                 </p>
               </div>
 
-              <div className="mx-5 h-px flex-1 bg-gradient-to-r from-cyan-400/45 to-transparent" />
+              <div className="mx-5 h-px flex-1 bg-gradient-to-r from-[#F5B800]/45 to-transparent" />
 
               <p className="text-[9px] font-bold uppercase tracking-[0.14em] text-white/35">
                 Engage → Convert → Learn
@@ -793,221 +794,7 @@ export default function HomePage() {
 
           </div>
 
-          {/* THREE PRODUCT CARDS */}
-          <div className="mt-10 grid gap-5 lg:grid-cols-3">
-
-            {/* AI SALES ASSISTANT */}
-            <div className="group relative flex min-h-[575px] flex-col overflow-hidden rounded-[18px] border border-cyan-400/45 bg-[#031016]/95 shadow-[0_18px_55px_rgba(0,0,0,0.48)]">
-
-              <div className="relative h-[165px] overflow-hidden">
-                <img
-                  src="/images/how-it-works/how-it-works-hero.JPG"
-                  alt="AI Sales Assistant"
-                  className="h-full w-full object-cover transition duration-500 "
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#031016] via-[#031016]/20 to-transparent" />
-              </div>
-
-              <div className="flex flex-1 flex-col px-7 pb-7">
-
-                <div className="relative z-10 -mt-5 flex items-center gap-4">
-
-                  <div className="flex h-[56px] w-[56px] shrink-0 items-center justify-center rounded-[12px] border border-cyan-400 bg-[#07191f] text-[17px] font-black text-cyan-300 shadow-[0_0_20px_rgba(34,211,238,0.16)]">
-                    AI
-                  </div>
-
-                  <div>
-                    <h3 className="text-[23px] font-bold tracking-[-0.03em] text-white">
-                      AI Sales Assistant
-                    </h3>
-
-                    <p className="mt-1 text-[10px] font-bold uppercase tracking-[0.19em] text-cyan-400">
-                      More enquiries. More sales.
-                    </p>
-                  </div>
-
-                </div>
-
-                <p className="mt-5 text-[13px] leading-6 text-white/70">
-                  Convert more enquiries into qualified buyers, appointments
-                  and sales with intelligent 24/7 automation.
-                </p>
-
-                <div className="my-5 h-px bg-white/15" />
-
-                <div className="space-y-[12px] text-[13px] text-white/90">
-                  <div className="flex gap-3"><span className="font-bold text-cyan-400">✓</span>24/7 lead handling</div>
-                  <div className="flex gap-3"><span className="font-bold text-cyan-400">✓</span>Vehicle recommendations</div>
-                  <div className="flex gap-3"><span className="font-bold text-cyan-400">✓</span>Buyer qualification</div>
-                  <div className="flex gap-3"><span className="font-bold text-cyan-400">✓</span>Appointment booking</div>
-                  <div className="flex gap-3"><span className="font-bold text-cyan-400">✓</span>Automated follow-up</div>
-                </div>
-
-                <div className="mt-auto pt-7">
-
-                  <p className="text-[16px] font-bold text-white">
-                    Pricing tailored to your dealership
-                  </p>
-
-                  <p className="mt-1 text-[11px] leading-5 text-white/55">
-                    Configured around your requirements and dealership operation.
-                  </p>
-
-                  <a
-                    href="/book-demo"
-                    className="mt-5 flex h-[50px] items-center justify-center rounded-[9px] border border-cyan-400 text-[11px] font-bold uppercase tracking-[0.18em] text-cyan-300 transition hover:bg-cyan-400/10"
-                  >
-                    Discuss Pricing&nbsp;&nbsp; →
-                  </a>
-
-                </div>
-              </div>
-            </div>
-
-            {/* MARKET INTELLIGENCE */}
-            <div className="group relative flex min-h-[575px] flex-col overflow-hidden rounded-[18px] border border-cyan-400/45 bg-[#031016]/95 shadow-[0_18px_55px_rgba(0,0,0,0.48)]">
-
-              <div className="relative h-[165px] overflow-hidden">
-                <img
-                  src="/images/how-it-works/feature-vehicle-market-analysis.JPG"
-                  alt="Market Intelligence"
-                  className="h-full w-full object-cover transition duration-500 "
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#031016] via-[#031016]/20 to-transparent" />
-              </div>
-
-              <div className="flex flex-1 flex-col px-7 pb-7">
-
-                <div className="relative z-10 -mt-5 flex items-center gap-4">
-
-                  <div className="flex h-[56px] w-[56px] shrink-0 items-center justify-center rounded-[12px] border border-cyan-400 bg-[#07191f] text-[17px] font-black text-cyan-300 shadow-[0_0_20px_rgba(34,211,238,0.16)]">
-                    MI
-                  </div>
-
-                  <div>
-                    <h3 className="text-[23px] font-bold tracking-[-0.03em] text-white">
-                      Market Intelligence
-                    </h3>
-
-                    <p className="mt-1 text-[10px] font-bold uppercase tracking-[0.19em] text-cyan-400">
-                      Better data. Smarter decisions.
-                    </p>
-                  </div>
-
-                </div>
-
-                <p className="mt-5 text-[13px] leading-6 text-white/70">
-                  Make stronger acquisition decisions using auction, valuation,
-                  liquidity, preparation and market intelligence.
-                </p>
-
-                <div className="my-5 h-px bg-white/15" />
-
-                <div className="space-y-[12px] text-[13px] text-white/90">
-                  <div className="flex gap-3"><span className="font-bold text-cyan-400">✓</span>BCA &amp; Manheim analysis</div>
-                  <div className="flex gap-3"><span className="font-bold text-cyan-400">✓</span>Market valuation</div>
-                  <div className="flex gap-3"><span className="font-bold text-cyan-400">✓</span>Liquidity &amp; stock-turn analysis</div>
-                  <div className="flex gap-3"><span className="font-bold text-cyan-400">✓</span>Target &amp; maximum bid</div>
-                  <div className="flex gap-3"><span className="font-bold text-cyan-400">✓</span>Preparation &amp; risk assessment</div>
-                </div>
-
-                <div className="mt-auto pt-7">
-
-                  <p className="text-[16px] font-bold text-white">
-                    Pricing tailored to your dealership
-                  </p>
-
-                  <p className="mt-1 text-[11px] leading-5 text-white/55">
-                    Configured around your stock profile and intelligence requirements.
-                  </p>
-
-                  <a
-                    href="/book-demo"
-                    className="mt-5 flex h-[50px] items-center justify-center rounded-[9px] border border-cyan-400 text-[11px] font-bold uppercase tracking-[0.18em] text-cyan-300 transition hover:bg-cyan-400/10"
-                  >
-                    Discuss Pricing&nbsp;&nbsp; →
-                  </a>
-
-                </div>
-              </div>
-            </div>
-
-            {/* COMPLETE AUTOSALESAI */}
-            <div className="group relative flex min-h-[575px] flex-col overflow-hidden rounded-[18px] border border-[#F2BC00] bg-[#100c02]/95 shadow-[0_0_34px_rgba(242,188,0,0.15),0_18px_55px_rgba(0,0,0,0.5)]">
-
-              <div className="relative h-[165px] overflow-hidden">
-
-                <img
-                  src="/images/home/home-hero-car.png"
-                  alt="Complete AutoSalesAI"
-                  className="h-full w-full object-cover object-center transition duration-500 "
-                />
-
-                <div className="absolute inset-0 bg-gradient-to-t from-[#100c02] via-[#100c02]/20 to-transparent" />
-
-                <div className="absolute right-4 top-4 rounded-full bg-[#F2BC00] px-4 py-[7px] text-[9px] font-black uppercase tracking-[0.15em] text-black shadow-[0_0_18px_rgba(242,188,0,0.28)]">
-                  Complete Platform
-                </div>
-
-              </div>
-
-              <div className="flex flex-1 flex-col px-7 pb-7">
-
-                <div className="relative z-10 -mt-5 flex items-center gap-4">
-
-                  <div className="flex h-[56px] w-[56px] shrink-0 items-center justify-center rounded-[12px] border border-[#F2BC00] bg-[#171104] text-[17px] font-black text-[#F2BC00] shadow-[0_0_20px_rgba(242,188,0,0.18)]">
-                    AS
-                  </div>
-
-                  <div>
-                    <h3 className="text-[23px] font-bold tracking-[-0.03em] text-white">
-                      Complete AutoSalesAI
-                    </h3>
-
-                    <p className="mt-1 text-[10px] font-bold uppercase tracking-[0.19em] text-[#F2BC00]">
-                      The full advantage.
-                    </p>
-                  </div>
-
-                </div>
-
-                <p className="mt-5 text-[13px] leading-6 text-white/70">
-                  Bring sales automation and acquisition intelligence together
-                  in one purpose-built platform for independent dealers.
-                </p>
-
-                <div className="my-5 h-px bg-[#F2BC00]/25" />
-
-                <div className="space-y-[12px] text-[13px] text-white/95">
-                  <div className="flex gap-3"><span className="font-bold text-[#F2BC00]">✓</span>AI Sales Assistant</div>
-                  <div className="flex gap-3"><span className="font-bold text-[#F2BC00]">✓</span>Market Intelligence</div>
-                  <div className="flex gap-3"><span className="font-bold text-[#F2BC00]">✓</span>Unified dealer platform</div>
-                  <div className="flex gap-3"><span className="font-bold text-[#F2BC00]">✓</span>Smarter buying &amp; selling</div>
-                  <div className="flex gap-3"><span className="font-bold text-[#F2BC00]">✓</span>Maximum profitability</div>
-                </div>
-
-                <div className="mt-auto pt-7">
-
-                  <p className="text-[16px] font-bold text-white">
-                    Pricing tailored to your dealership
-                  </p>
-
-                  <p className="mt-1 text-[11px] leading-5 text-white/55">
-                    Combine both AutoSalesAI platforms around your dealership.
-                  </p>
-
-                  <a
-                    href="/book-demo"
-                    className="mt-5 flex h-[50px] items-center justify-center rounded-[9px] bg-[#F2BC00] text-[11px] font-black uppercase tracking-[0.18em] text-black shadow-[0_0_24px_rgba(242,188,0,0.25)] transition hover:bg-[#ffd02a]"
-                  >
-                    Discuss Pricing&nbsp;&nbsp; →
-                  </a>
-
-                </div>
-              </div>
-            </div>
-
-          </div>
+          <PricingPlans />
 
           {/* BENEFIT STRIP — OPTION 2 PREMIUM IMAGE PANELS */}
           <div className="mt-7 grid overflow-hidden rounded-[18px] border border-white/30 bg-[#030708] shadow-[0_20px_55px_rgba(0,0,0,0.42)] sm:grid-cols-2 lg:grid-cols-4">
@@ -1106,15 +893,15 @@ export default function HomePage() {
 
               <div className="relative z-10 flex h-full items-center gap-6 px-7">
 
-                <div className="flex h-[86px] w-[86px] shrink-0 items-center justify-center rounded-[17px] border-2 border-[#F2BC00] bg-black/65 shadow-[0_0_30px_rgba(242,188,0,0.20)]">
+                <div className="flex h-[86px] w-[86px] shrink-0 items-center justify-center rounded-[17px] border-2 border-[#00BDF2] bg-black/65 shadow-[0_0_30px_rgba(0,189,242,0.20)]">
 
                   <div className="relative h-[52px] w-[52px]">
 
-                    <div className="absolute left-[5px] top-[2px] h-[15px] w-[42px] rounded-[50%] border-[4px] border-[#F2BC00]" />
+                    <div className="absolute left-[5px] top-[2px] h-[15px] w-[42px] rounded-[50%] border-[4px] border-[#00BDF2]" />
 
-                    <div className="absolute left-[5px] top-[15px] h-[15px] w-[42px] rounded-[50%] border-[4px] border-[#F2BC00]" />
+                    <div className="absolute left-[5px] top-[15px] h-[15px] w-[42px] rounded-[50%] border-[4px] border-[#00BDF2]" />
 
-                    <div className="absolute left-[5px] top-[28px] h-[15px] w-[42px] rounded-[50%] border-[4px] border-[#F2BC00]" />
+                    <div className="absolute left-[5px] top-[28px] h-[15px] w-[42px] rounded-[50%] border-[4px] border-[#00BDF2]" />
 
                   </div>
 
@@ -1408,6 +1195,7 @@ function HeroPhotoBenefit({
   title: string;
   text: string;
 }) {
+  const market = /auction|bid|multi-source|stock|price|pricing|risk|market|source|analyse|analy|decide|retail|data-driven|buy/i.test(title);
   return (
     <div className="group overflow-hidden rounded-[12px] border border-white/15 bg-black/65 transition duration-300  ">
       <div className="relative h-[92px] overflow-hidden">
@@ -1422,7 +1210,7 @@ function HeroPhotoBenefit({
       </div>
 
       <div className="p-3">
-        <div className="mb-2 h-[2px] w-7 bg-[#F5B800]" />
+        <div className={`mb-2 h-[2px] w-7 ${market ? "bg-[#00BDF2]" : "bg-[#F5B800]"}`} />
         <h3 className="text-[12px] font-bold leading-tight text-white">
           {title}
         </h3>
@@ -1443,6 +1231,7 @@ function PhotoMetric({
   title: string;
   subtitle: string;
 }) {
+  const market = /auction|bid|multi-source|stock|price|pricing|risk|market|source|analyse|analy|decide|retail|data-driven|buy/i.test(title);
   return (
     <div className="group relative min-h-[145px] overflow-hidden rounded-[12px] border border-white/10 bg-black transition duration-300  ">
       <Image
@@ -1456,7 +1245,7 @@ function PhotoMetric({
       <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-black/5" />
 
       <div className="absolute inset-x-0 bottom-0 p-3">
-        <div className="mb-2 h-[2px] w-7 bg-[#F5B800]" />
+        <div className={`mb-2 h-[2px] w-7 ${market ? "bg-[#00BDF2]" : "bg-[#F5B800]"}`} />
         <p className="text-[14px] font-bold uppercase leading-[1.05] text-white">
           {title}
         </p>
@@ -1477,9 +1266,10 @@ function HowBenefit({
   title: string;
   text: string;
 }) {
+  const market = /auction|bid|multi-source|stock|price|pricing|risk|market|source|analyse|analy|decide|retail|data-driven|buy/i.test(title);
   return (
     <div className="flex items-center gap-4 rounded-[12px] border border-[#8d6b17]/70 bg-black/65 px-4 py-4 backdrop-blur-sm">
-      <div className="shrink-0 text-[#F5B800]">
+      <div className={`shrink-0 ${market ? "text-[#00BDF2]" : "text-[#F5B800]"}`}>
         <Icon name={icon} size={30} />
       </div>
 
@@ -1507,6 +1297,7 @@ function HowImageStep({
   text: string;
   footer: string;
 }) {
+  const market = /auction|bid|multi-source|stock|price|pricing|risk|market|source|analyse|analy|decide|retail|data-driven|buy/i.test(title);
   return (
     <div className="group relative overflow-hidden rounded-[14px] border border-white/15 bg-[#05090b] transition duration-300  ">
 
@@ -1522,7 +1313,7 @@ function HowImageStep({
       </div>
 
       <div className="flex min-h-[190px] flex-col p-4">
-        <h3 className="text-[18px] font-bold uppercase text-[#F5B800]">
+        <h3 className={`text-[18px] font-bold uppercase ${market ? "text-[#00BDF2]" : "text-[#F5B800]"}`}>
           {title}
         </h3>
 
@@ -1531,7 +1322,7 @@ function HowImageStep({
         </p>
 
         <div className="mt-auto pt-4">
-          <div className="rounded-full border border-[#8d6b17] px-3 py-2 text-center text-[10px] font-semibold text-[#F5B800]">
+          <div className={`rounded-full border border-[#8d6b17] px-3 py-2 text-center text-[10px] font-semibold ${market ? "text-[#00BDF2]" : "text-[#F5B800]"}`}>
             {footer}
           </div>
         </div>
@@ -1549,6 +1340,7 @@ function HowTrustImageCard({
   title: string;
   text: string;
 }) {
+  const market = /auction|bid|multi-source|stock|price|pricing|risk|market|source|analyse|analy|decide|retail|data-driven|buy/i.test(title);
   return (
     <div className="group relative overflow-hidden rounded-[16px] border border-white/15 bg-[#050708] shadow-[0_14px_45px_rgba(0,0,0,0.35)] transition duration-300  ">
 
@@ -1566,7 +1358,7 @@ function HowTrustImageCard({
 
       <div className="relative min-h-[130px] px-6 pb-6 pt-4">
 
-        <div className="mb-4 h-[2px] w-12 bg-[#F5B800] transition-all duration-300 " />
+        <div className={`mb-4 h-[2px] w-12 ${market ? "bg-[#00BDF2]" : "bg-[#F5B800]"} transition-all duration-300 `} />
 
         <h3 className="text-[20px] font-bold tracking-[-0.025em] text-white">
           {title}

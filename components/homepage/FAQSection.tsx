@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
+import { useState, type CSSProperties } from "react";
 
 const faqs = [
   {
@@ -185,14 +185,16 @@ export default function FAQSection() {
             <div className="grid items-start gap-x-5 gap-y-[7px] lg:grid-cols-2">
               {faqs.map((faq, index) => {
                 const isOpen = openIndex === index;
+                const market = /Market Intelligence analyse|Target Bid|Maximum Bid|BUY \/ REVIEW|guarantee profit|buying criteria|BCA and Manheim/i.test(faq.question);
 
                 return (
                   <div
                     key={faq.question}
+                    style={{ "--faq-accent": market ? "#00BDF2" : "#F5B800" } as CSSProperties}
                     className={`overflow-hidden rounded-[8px] border transition-all duration-300 ${
                       isOpen
-                        ? "border-[#F5B800]/75 bg-[#071015]/95 shadow-[0_0_22px_rgba(245,184,0,0.07)]"
-                        : "border-white/[0.15] bg-[#030a0e]/90 hover:border-[#F5B800]/45"
+                        ? "border-[var(--faq-accent)]/75 bg-[#071015]/95 shadow-[0_0_22px_rgba(255,255,255,0.04)]"
+                        : "border-white/[0.15] bg-[#030a0e]/90 hover:border-[var(--faq-accent)]/45"
                     }`}
                   >
                     <button
@@ -208,8 +210,8 @@ export default function FAQSection() {
                       <span
                         className={`flex h-[23px] w-[23px] shrink-0 items-center justify-center rounded-full border text-[15px] font-light leading-none transition-all duration-300 ${
                           isOpen
-                            ? "border-[#F5B800] bg-[#F5B800] text-black"
-                            : "border-[#F5B800] text-[#F5B800]"
+                            ? "border-[var(--faq-accent)] bg-[var(--faq-accent)] text-black"
+                            : "border-[var(--faq-accent)] text-[var(--faq-accent)]"
                         }`}
                       >
                         {isOpen ? "−" : "+"}
@@ -217,7 +219,7 @@ export default function FAQSection() {
                     </button>
 
                     {isOpen && (
-                      <div className="border-t border-[#F5B800]/20 px-[14px] pb-3 pt-2.5">
+                      <div className="border-t border-[var(--faq-accent)]/20 px-[14px] pb-3 pt-2.5">
                         <p className="text-[12px] leading-[1.55] text-white/75">
                           {faq.answer}
                         </p>

@@ -47,7 +47,7 @@ const FooterLink = ({
 }) => (
   <a
     href={href}
-    className="inline-flex min-h-8 items-center rounded text-sm leading-6 text-brand-muted transition-colors duration-200 hover:text-brand-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold"
+    className={`inline-flex min-h-8 items-center rounded text-sm leading-6 transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 ${href.startsWith("/market-intelligence") ? "text-[#00BDF2]/85 hover:text-[#70e1ff] focus-visible:outline-[#00BDF2]" : href.startsWith("/ai-sales-assistant") ? "text-[#F5B800]/85 hover:text-[#ffd24d] focus-visible:outline-[#F5B800]" : "text-brand-muted hover:text-brand-gold focus-visible:outline-brand-gold"}`}
   >
     {children}
   </a>

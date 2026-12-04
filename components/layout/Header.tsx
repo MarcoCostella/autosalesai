@@ -25,6 +25,12 @@ const marketNavigation = [
   ["Settings", "/market-intelligence/settings"]
 ];
 
+function productNavigationColour(href: string, active: boolean) {
+  if (href.startsWith("/market-intelligence")) return active ? "text-[#00BDF2]" : "text-[#00BDF2]/85 hover:text-[#70e1ff]";
+  if (href.startsWith("/ai-sales-assistant")) return active ? "text-[#F5B800]" : "text-[#F5B800]/85 hover:text-[#ffd24d]";
+  return active ? "text-brand-gold" : "text-white hover:text-brand-gold";
+}
+
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
@@ -62,9 +68,7 @@ export default function Header() {
               href={href}
               aria-current={pathname === href ? "page" : undefined}
               className={`inline-flex min-h-11 items-center whitespace-nowrap text-[11px] min-[1400px]:text-[12px] font-bold uppercase tracking-[0.12em] transition ${
-                pathname === href
-                  ? "text-brand-gold"
-                  : "text-white hover:text-brand-gold"
+                productNavigationColour(href, pathname === href || (href !== "/" && pathname.startsWith(href)))
               }`}
             >
               {label}
@@ -92,7 +96,7 @@ export default function Header() {
 
       <nav aria-label="Tablet navigation" className="mx-auto hidden max-w-[1440px] flex-wrap items-center justify-center gap-x-5 border-t border-white/10 px-5 py-1 min-[700px]:flex min-[1200px]:hidden">
         {navigation.map(([label, href]) => (
-          <Link key={href} href={href} aria-current={pathname === href ? "page" : undefined} className={`inline-flex min-h-11 items-center whitespace-nowrap text-[11px] font-bold uppercase tracking-[0.10em] transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-gold ${pathname === href ? "text-brand-gold" : "text-white hover:text-brand-gold"}`}>
+          <Link key={href} href={href} aria-current={pathname === href ? "page" : undefined} className={`inline-flex min-h-11 items-center whitespace-nowrap text-[11px] font-bold uppercase tracking-[0.10em] transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-gold ${productNavigationColour(href, pathname === href || (href !== "/" && pathname.startsWith(href)))}`}>
             {label === "Book Demo" ? "Book a Demo" : label}
           </Link>
         ))}
@@ -106,15 +110,15 @@ export default function Header() {
                 key={href}
                 href={href}
                 onClick={() => setMenuOpen(false)}
-                className="border border-white/10 px-4 py-2.5 text-[11px] font-bold uppercase tracking-[0.14em] text-white transition hover:border-brand-gold hover:text-brand-gold"
+                className={`border border-white/10 px-4 py-2.5 text-[11px] font-bold uppercase tracking-[0.14em] transition ${productNavigationColour(href, pathname === href)}`}
               >
                 {label}
               </Link>
             ))}
 
             {inMarketIntelligence && (
-              <div className="mt-2 border-t border-brand-gold/30 pt-5">
-                <div className="mb-3 text-[10px] font-bold uppercase tracking-[0.22em] text-brand-gold">
+              <div className="mt-2 border-t border-[#00BDF2]/30 pt-5">
+                <div className="mb-3 text-[10px] font-bold uppercase tracking-[0.22em] text-[#00BDF2]">
                   Market Intelligence
                 </div>
 
@@ -126,8 +130,8 @@ export default function Header() {
                       onClick={() => setMenuOpen(false)}
                       className={`border px-3 py-3 text-[10px] font-bold uppercase tracking-[0.10em] transition ${
                         pathname === href
-                          ? "border-brand-gold bg-brand-gold/10 text-brand-gold"
-                          : "border-white/10 text-white hover:border-brand-gold hover:text-brand-gold"
+                          ? "border-[#00BDF2] bg-[#00BDF2]/10 text-[#00BDF2]"
+                          : "border-white/10 text-white hover:border-[#00BDF2] hover:text-[#00BDF2]"
                       }`}
                     >
                       {label}

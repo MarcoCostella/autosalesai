@@ -140,7 +140,7 @@ function MiniSparkline({
       <polyline
         points={coords}
         fill="none"
-        stroke={negative ? "#ef4444" : "#d7ad25"}
+        stroke={negative ? "#ef4444" : "#00BDF2"}
         strokeWidth="1.5"
         vectorEffect="non-scaling-stroke"
       />
@@ -396,7 +396,7 @@ export default function AuctionsPage() {
             <div className="mt-4 grid gap-4 2xl:grid-cols-[minmax(0,2.05fr)_minmax(360px,1fr)]">
               {/* UPCOMING AUCTIONS */}
 
-              <div id="auction-list" className="scroll-mt-44 overflow-hidden rounded-xl border border-[#765b12]/60 bg-[#0a0c0d]">
+              <div id="auction-list" className="scroll-mt-44 overflow-hidden rounded-xl border border-[#00BDF2]/60 bg-[#0a0c0d]">
                 <div className="flex min-h-[62px] items-center justify-between border-b border-white/10 px-5">
                   <h2 className="text-[17px] font-semibold">
                     Upcoming Auctions
@@ -409,7 +409,7 @@ export default function AuctionsPage() {
                       }
                       className={`rounded-md px-4 py-2 text-xs ${
                         viewMode === "table"
-                          ? "border border-[#80620f] bg-[#2b230d] text-[#dcb326]"
+                          ? "border border-[#00BDF2] bg-[#0b202a] text-[#00BDF2]"
                           : "text-white/50"
                       }`}
                     >
@@ -422,7 +422,7 @@ export default function AuctionsPage() {
                       }
                       className={`rounded-md px-4 py-2 text-xs ${
                         viewMode === "calendar"
-                          ? "border border-[#80620f] bg-[#2b230d] text-[#dcb326]"
+                          ? "border border-[#00BDF2] bg-[#0b202a] text-[#00BDF2]"
                           : "text-white/50"
                       }`}
                     >
@@ -508,7 +508,7 @@ export default function AuctionsPage() {
                                         <div
                                           key={vehicle.name}
                                           title={vehicle.name}
-                                          className="group relative h-[52px] w-[86px] shrink-0 overflow-hidden rounded-md border border-[#7e641c]/55 bg-[#111315] shadow-[0_0_0_1px_rgba(0,0,0,0.35)]"
+                                          className="group relative h-[52px] w-[86px] shrink-0 overflow-hidden rounded-md border border-[#00BDF2]/55 bg-[#111315] shadow-[0_0_0_1px_rgba(0,0,0,0.35)]"
                                         >
                                           <img
                                             src={vehicle.image}
@@ -543,7 +543,7 @@ export default function AuctionsPage() {
                                 <td className="px-4 py-4">
                                   <Link
                                     href={`/market-intelligence/auctions/${auction.id}`}
-                                    className="inline-flex items-center gap-2 rounded-md border border-[#8b6913] px-4 py-2 text-[10px] font-semibold text-[#e0b72a] transition hover:bg-[#d7ad25] hover:text-black"
+                                    className="inline-flex items-center gap-2 rounded-md border border-[#00BDF2] px-4 py-2 text-[10px] font-semibold text-[#00BDF2] transition hover:bg-[#00BDF2] hover:text-black"
                                   >
                                     ◉
                                     <span>
@@ -560,7 +560,7 @@ export default function AuctionsPage() {
 
                     <Link
                       href="/market-intelligence/auctions/all"
-                      className="flex h-[55px] items-center justify-center gap-3 text-xs font-semibold text-[#d7ad25] hover:text-[#f0ca4c]"
+                      className="flex h-[55px] items-center justify-center gap-3 text-xs font-semibold text-[#00BDF2] hover:text-[#00BDF2]"
                     >
                       View all auctions
                       <span>→</span>
@@ -594,7 +594,7 @@ export default function AuctionsPage() {
                             {auction.location}
                           </div>
 
-                          <div className="mt-5 text-xs text-[#d7ad25]">
+                          <div className="mt-5 text-xs text-[#00BDF2]">
                             {auction.vehicles} vehicles
                           </div>
                         </div>
@@ -607,13 +607,13 @@ export default function AuctionsPage() {
               {/* RIGHT ANALYTICS */}
 
               <div className="grid min-w-0 gap-4">
-                <div className="rounded-xl border border-[#765b12]/60 bg-[#0a0c0d] p-5">
+                <div className="rounded-xl border border-[#00BDF2]/60 bg-[#0a0c0d] p-5">
                   <h2 className="text-[16px] font-semibold">
                     Auction Source Breakdown
                   </h2>
 
                   <div className="mt-4 flex flex-col items-center justify-between gap-5 sm:flex-row sm:gap-7">
-                    <div className="relative h-[140px] w-[140px] shrink-0 rounded-full bg-[conic-gradient(#4169b2_0_50%,#d6a83a_50%_86%,#875a9d_86%_100%)]">
+                    <div className="relative h-[140px] w-[140px] shrink-0 rounded-full bg-[conic-gradient(#4169b2_0_50%,#00BDF2_50%_86%,#875a9d_86%_100%)]">
                       <div className="absolute inset-[27px] flex flex-col items-center justify-center rounded-full bg-[#0a0c0d]">
                         <div className="text-[26px] font-bold">
                           14
@@ -633,7 +633,7 @@ export default function AuctionsPage() {
                       />
 
                       <Legend
-                        colour="#d6a83a"
+                        colour="#00BDF2"
                         label="Manheim"
                         value="5 (36%)"
                       />
@@ -647,7 +647,7 @@ export default function AuctionsPage() {
                   </div>
                 </div>
 
-                <div className="rounded-xl border border-[#765b12]/60 bg-[#0a0c0d] p-5">
+                <div className="rounded-xl border border-[#00BDF2]/60 bg-[#0a0c0d] p-5">
                   <h2 className="text-[16px] font-semibold">
                     Auction Volume (Next 7 Days)
                   </h2>
@@ -697,7 +697,7 @@ export default function AuctionsPage() {
 
             {/* MARKET ACTIVITY */}
 
-            <div className="mt-4 rounded-xl border border-[#765b12]/60 bg-[#0a0c0d] p-5">
+            <div className="mt-4 rounded-xl border border-[#00BDF2]/60 bg-[#0a0c0d] p-5">
               <div className="flex items-center justify-between">
                 <h2 className="text-[17px] font-semibold">
                   Market Activity Overview
@@ -705,7 +705,7 @@ export default function AuctionsPage() {
 
                 <Link
                   href="/market-intelligence/analytics"
-                  className="rounded-md border border-[#7f6112] px-4 py-2 text-[10px] font-semibold text-[#d9af24] hover:bg-[#d7ad25] hover:text-black"
+                  className="rounded-md border border-[#00BDF2] px-4 py-2 text-[10px] font-semibold text-[#00BDF2] hover:bg-[#00BDF2] hover:text-black"
                 >
                   View full analytics →
                 </Link>
@@ -943,7 +943,7 @@ function SelectFilter({
           event.target.value
         )
       }
-      className="h-11 rounded-lg border border-white/10 bg-[#0d0f10] px-4 text-xs text-white/70 outline-none transition focus:border-[#8f6e18]"
+      className="h-11 rounded-lg border border-white/10 bg-[#0d0f10] px-4 text-xs text-white/70 outline-none transition focus:border-[#00BDF2]"
     >
       {options.map(
         (option) => (
