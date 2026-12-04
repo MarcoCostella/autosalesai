@@ -1,23 +1,19 @@
-import type { LeadFields } from "@/lib/demo-data";
+import Image from "next/image";
+import { ClipboardCheck, CheckCircle2, ArrowDownToLine } from "lucide-react";
+import { sampleVehicles, type LeadFields } from "@/lib/demo-data";
 
-const fields = ["Customer", "Preferred contact", "Vehicle of interest", "Requirements", "Budget", "Buying timeframe", "Part exchange", "Reported condition", "Requested day", "Visit purpose", "Requested viewing", "Dealer note", "Next action"];
+const fields = ["Customer", "Preferred contact", "Requirements", "Budget", "Buying timeframe", "Part exchange", "Reported condition", "Requested day", "Visit purpose", "Requested viewing", "Dealer note", "Next action"];
 
 export default function LeadSummaryCard({ summary, complete }: { summary: LeadFields; complete: boolean }) {
+  const vehicle = sampleVehicles.find(v=>summary["Vehicle of interest"]?.startsWith(v.name));
+  const captured = fields.filter(field=>summary[field]);
   const conversationSummary = [summary["Vehicle of interest"], summary["Buying timeframe"], summary["Requested viewing"], summary["Part exchange"]].filter(Boolean).join(". ");
-  return (
-    <aside aria-labelledby="lead-summary-heading" className="rounded-2xl border border-white/15 bg-[#080e11] p-5 md:p-6">
-      <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#F5B800]">What your dealership receives</p>
-      <div className="mt-3 flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-5">
-        <h3 id="lead-summary-heading" className="text-xl font-bold text-white">Dealer lead summary</h3>
-        <span className={`rounded-full px-3 py-1 text-[10px] font-semibold ${complete ? "bg-emerald-400/10 text-emerald-300" : "bg-[#F5B800]/10 text-[#F5B800]"}`}>{complete ? "Example ready" : "Building enquiry"}</span>
-      </div>
-      <dl className="divide-y divide-white/10">
-        {fields.filter((field) => summary[field] || ["Customer", "Preferred contact", "Vehicle of interest", "Buying timeframe", "Requested viewing"].includes(field)).map((field) => (
-          <div key={field} className="py-3"><dt className="text-[10px] uppercase tracking-[0.12em] text-white/45">{field}</dt><dd className={`mt-1 text-sm leading-6 ${summary[field] ? "text-white/90" : "italic text-white/35"}`}>{summary[field] || "Not captured yet"}</dd></div>
-        ))}
-      </dl>
-      {complete && <div className="mt-4 rounded-xl border border-emerald-400/20 bg-emerald-400/5 p-4"><h4 className="text-xs font-bold text-emerald-300">Conversation summary</h4><p className="mt-2 text-sm leading-6 text-white/75">{`${conversationSummary}.`}</p></div>}
-      <p className="mt-5 text-xs leading-5 text-white/45">Demonstration only. No enquiry is sent, no appointment is booked and no customer data is collected.</p>
-    </aside>
-  );
+  return <aside aria-labelledby="lead-summary-heading" className="overflow-hidden rounded-[22px] border border-white/15 bg-[#0d1417]">
+    <div className="relative isolate border-b border-white/10 p-5 sm:p-6"><Image src="/images/how-it-works/real-inventory.png" alt="" fill sizes="450px" className="-z-20 object-cover opacity-30" /><div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#0d1417] via-[#0d1417]/85 to-[#0d1417]/40" /><div className="mb-4 flex items-center gap-2"><ClipboardCheck aria-hidden="true" size={17} className="text-[#F5B800]" /><p className="text-[9px] font-bold uppercase tracking-[0.16em] text-[#F5B800]">Behind the conversation</p></div><h3 id="lead-summary-heading" className="text-xl font-bold tracking-tight text-white">A clearer handover<br />for your sales team.</h3><p className="mt-3 text-xs leading-6 text-white/60">Buyer needs, vehicle interest and next steps — gathered as the conversation develops.</p><span className={`mt-4 inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[9px] font-semibold ${complete ? "border-emerald-400/25 bg-emerald-400/10 text-emerald-300" : "border-[#F5B800]/20 bg-[#F5B800]/5 text-[#F5B800]"}`}>{complete ? <CheckCircle2 aria-hidden="true" size={11} /> : <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#F5B800]" />}{complete ? "Example enquiry ready" : "Enquiry taking shape"}</span></div>
+    <div className="p-5 sm:p-6">{vehicle ? <div className="mb-5 overflow-hidden rounded-xl border border-[#F5B800]/20 bg-[#080e11]"><div className="relative aspect-[16/8] bg-white/5"><Image src={vehicle.image} alt={`Vehicle of interest: ${vehicle.name}`} fill sizes="(min-width:1024px) 350px, 85vw" className="object-cover" /><div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#080e11] to-transparent" /></div><div className="px-4 pb-4"><p className="text-[8px] font-semibold uppercase tracking-[0.15em] text-[#F5B800]">Vehicle of interest · sample stock</p><div className="mt-2 flex flex-wrap items-center justify-between gap-2"><h4 className="text-sm font-bold text-white">{vehicle.name}</h4><p className="text-sm font-bold text-[#F5B800]">{vehicle.price}</p></div><p className="mt-2 text-[10px] leading-5 text-white/50">{vehicle.details}</p></div></div> : <div className="mb-5 rounded-xl border border-dashed border-[#F5B800]/25 bg-[#F5B800]/[0.03] p-4"><p className="text-xs font-semibold text-[#F5B800]">From stock match to sales opportunity</p><p className="mt-2 text-xs leading-6 text-white/55">Choose a car in the conversation to add it to this enquiry.</p><div className="mt-3 grid grid-cols-2 gap-2">{sampleVehicles.map(v=><div key={v.name}><div className="relative aspect-[16/9] overflow-hidden rounded-lg"><Image src={v.image} alt={v.name} fill sizes="160px" className="object-cover" /></div><p className="mt-2 text-[9px] text-white/60">{v.name}</p></div>)}</div></div>}
+      <div className="mb-3 flex items-center justify-between gap-2"><h4 className="text-xs font-bold text-white">Dealer lead summary</h4><span className="text-[9px] text-white/40">{captured.length} details captured</span></div><dl className="grid grid-cols-2 gap-x-4">{fields.filter(field=>summary[field] || ["Customer", "Preferred contact"].includes(field)).map(field=><div key={field} className={`min-w-0 border-t border-white/10 py-3 ${["Part exchange","Dealer note","Next action","Requested viewing"].includes(field) ? "col-span-2" : ""}`}><dt className="text-[8px] font-semibold uppercase leading-4 tracking-[0.1em] text-white/40">{field}</dt><dd className={`mt-1 break-words text-xs leading-6 ${summary[field] ? "text-white/85" : "text-white/35"}`}>{summary[field] || "Awaiting a sample reply"}</dd></div>)}</dl>
+      {complete && <div className="mt-4 rounded-xl border border-emerald-400/20 bg-emerald-400/5 p-4"><div className="flex items-center gap-2"><ArrowDownToLine aria-hidden="true" size={14} className="text-emerald-300" /><h4 className="text-xs font-bold text-emerald-300">Ready for a human follow-up</h4></div><p className="mt-2 text-xs leading-6 text-white/70">{conversationSummary}.</p></div>}
+      <p className="mt-5 border-t border-white/10 pt-4 text-[10px] leading-5 text-white/40">Demonstration only. No enquiry is sent, no appointment is booked and no customer data is collected.</p>
+    </div>
+  </aside>;
 }
