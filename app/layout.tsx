@@ -22,6 +22,7 @@ export const metadata: Metadata = {
   title:"AutoSalesAI | AI Sales & Market Intelligence for UK Car Dealers",
   description:"AI sales assistance and used-car market intelligence for independent UK dealerships.",
   applicationName:"AutoSalesAI",
+  formatDetection:{telephone:false},
   openGraph:{title:"AutoSalesAI",description:"AI sales and market intelligence for independent UK car dealers.",siteName:"AutoSalesAI",locale:"en_GB",type:"website",images:[{url:"/images/home/home-hero-car.png",alt:"AutoSalesAI"}]},
   verification:{google:process.env.GOOGLE_SITE_VERIFICATION||undefined,other:process.env.BING_SITE_VERIFICATION?{"msvalidate.01":process.env.BING_SITE_VERIFICATION}:undefined}
 };

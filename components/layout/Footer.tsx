@@ -118,9 +118,8 @@ export default function Footer() {
               </p>
 
               <div className="mt-4 space-y-3">
-                <a
-                  href="tel:+447929023079"
-                  className="group flex items-center gap-3 text-sm text-brand-muted transition-colors hover:text-brand-gold"
+                <span
+                  className="group flex items-center gap-3 text-sm text-brand-muted transition-colors "
                 >
                   <span
                     aria-hidden="true"
@@ -131,7 +130,7 @@ export default function Footer() {
                     </svg>
                   </span>
                   <span>07929 023079</span>
-                </a>
+                </span>
 
                 <a
                   href="/contact#contact-form"
