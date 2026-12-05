@@ -29,7 +29,7 @@ const resourceLinks = [
 const companyLinks = [
   { label: "About", href: "/about" },
   { label: "Book a Demo", href: "/book-demo" },
-  { label: "Contact", href: "/book-demo" },
+  { label: "Contact", href: "/contact" },
 ];
 
 const legalLinks = [
@@ -134,7 +134,7 @@ export default function Footer() {
                 </a>
 
                 <a
-                  href="mailto:contact@autosalesai.co.uk"
+                  href="/contact#contact-form"
                   className="group flex items-center gap-3 text-sm text-brand-muted transition-colors hover:text-brand-gold"
                 >
                   <span
