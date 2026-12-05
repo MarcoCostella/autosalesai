@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import SalesAssistantNavigation from "./SalesAssistantNavigation";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -62,7 +63,7 @@ export default function Header() {
         </Link>
 
         <nav className="hidden items-center gap-4 min-[1200px]:flex min-[1400px]:gap-6">
-          {navigation.slice(0, 5).map(([label, href]) => (
+          {navigation.slice(0, 5).map(([label, href]) => href === "/ai-sales-assistant" ? <SalesAssistantNavigation key={href} /> : (
             <Link
               key={href}
               href={href}
@@ -95,7 +96,7 @@ export default function Header() {
       </div>
 
       <nav aria-label="Tablet navigation" className="mx-auto hidden max-w-[1440px] flex-wrap items-center justify-center gap-x-5 border-t border-white/10 px-5 py-1 min-[700px]:flex min-[1200px]:hidden">
-        {navigation.map(([label, href]) => (
+        {navigation.map(([label, href]) => href === "/ai-sales-assistant" ? <SalesAssistantNavigation key={href} /> : (
           <Link key={href} href={href} aria-current={pathname === href ? "page" : undefined} className={`inline-flex min-h-11 items-center whitespace-nowrap text-[11px] font-bold uppercase tracking-[0.10em] transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-gold ${productNavigationColour(href, pathname === href || (href !== "/" && pathname.startsWith(href)))}`}>
             {label === "Book Demo" ? "Book a Demo" : label}
           </Link>
@@ -105,7 +106,7 @@ export default function Header() {
       {menuOpen && (
         <div id="mobile-navigation" className="phone-navigation max-h-[calc(100dvh-92px)] overflow-y-auto overscroll-contain border-t border-white/10 bg-black px-5 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] min-[700px]:hidden">
           <nav className="flex flex-col gap-2">
-            {navigation.map(([label, href]) => (
+            {navigation.map(([label, href]) => href === "/ai-sales-assistant" ? <SalesAssistantNavigation key={href} mobile onNavigate={()=>setMenuOpen(false)} /> : (
               <Link
                 key={href}
                 href={href}

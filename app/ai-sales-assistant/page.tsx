@@ -6,7 +6,7 @@ import InteractiveDemo from "@/components/demo/InteractiveDemo";
 import DealerPlatformPreview from "@/components/demo/DealerPlatformPreview";
 import Section from "@/components/layout/Section";
 
-import CaseStudyPreview from "@/components/homepage/CaseStudyPreview";
+
 
 export const metadata = pageMetadata("AI Sales Assistant for Car Dealers | AutoSalesAI","Explore an AI sales assistant for UK car dealerships: vehicle enquiries, buyer qualification, part exchange and viewing requests. Try the guided demonstration.","/ai-sales-assistant");
 
@@ -21,7 +21,7 @@ export default function HomePage() {
         <DealerPlatformPreview />
       </Section>
 
-      <CaseStudyPreview />
+
     </>
   );
 }
