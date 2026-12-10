@@ -8,7 +8,7 @@ const faqs = [
   {
     question: "What exactly does AutoSalesAI do?",
     answer:
-      "AutoSalesAI combines an AI Sales Assistant with Market Intelligence. It helps independent used car dealers respond to enquiries, qualify buyers, capture part exchanges, source stock, analyse auction opportunities, assess pricing and make more disciplined buying decisions.",
+      "AutoSalesAI combines an AI Sales Assistant with Market Intelligence. It helps independent car dealers respond to enquiries, qualify buyers, capture part exchanges, source stock, analyse auction opportunities, assess pricing and make more disciplined buying decisions.",
   },
   {
     question: "Does AutoSalesAI replace my sales team?",

@@ -87,7 +87,7 @@ export default function OutcomeBar() {
           </div>
 
           <p className="max-w-[560px] pt-6 text-lg leading-8 text-white/75 lg:justify-self-end">
-            AutoSalesAI is purpose-built for independent used car dealers.{" "}
+            AutoSalesAI is purpose-built for independent car dealers.{" "}
             <span className="font-bold text-brand-gold">More conversations.</span>{" "}
             More appointments.{" "}
             <span className="font-bold text-brand-gold">More sales.</span>

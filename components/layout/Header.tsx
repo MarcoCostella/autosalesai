@@ -57,7 +57,7 @@ export default function Header() {
             </span>
             <span className="block text-center font-body text-[7px] font-medium uppercase leading-[1.15] tracking-[0.08em] text-white min-[1400px]:text-[8px]">
               <span className="block whitespace-nowrap">AI Sales Assistant &amp; Market Intelligence</span>
-              <span className="mt-0.5 block tracking-[0.22em]">For Used Car Dealers</span>
+              <span className="mt-0.5 block tracking-[0.22em]">For Car Dealers</span>
             </span>
           </span>
         </Link>

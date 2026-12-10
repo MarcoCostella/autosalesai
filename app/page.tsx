@@ -41,7 +41,7 @@ export default function HomePage() {
             {/* LEFT HERO */}
             <div className="relative z-20 pt-2">
               <p className="text-[13px] font-semibold uppercase tracking-[0.20em] text-white">
-                Built For Used Car Dealers
+                Built For Car Dealers
               </p>
 
               <h1 className="mt-3 font-heading text-[40px] sm:text-[55px] font-bold leading-[0.96] tracking-[-0.045em] text-white">
@@ -56,7 +56,7 @@ export default function HomePage() {
 
               <p className="mt-5 max-w-[520px] text-[16px] leading-[1.45] text-white/88">
                 AutoSalesAI combines an AI Sales Assistant and powerful
-                Market Intelligence to help used car dealers source the right
+                Market Intelligence to help car dealers source the right
                 cars, price with confidence, sell faster and grow their business.
               </p>
 
