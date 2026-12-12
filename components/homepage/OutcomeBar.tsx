@@ -100,7 +100,7 @@ export default function OutcomeBar() {
           </p>
 
           <h2 className="mt-5 max-w-[760px] font-heading text-[42px] font-bold leading-[1.08] tracking-[-0.055em] text-white md:text-[56px]">
-            We help you respond faster, qualify better and close more deals.
+            We help you respond faster, qualify better and close more deals
           </h2>
         </div>
 

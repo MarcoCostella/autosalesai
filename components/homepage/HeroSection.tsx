@@ -35,7 +35,7 @@ export default function HeroSection() {
 
             <h1 className="mt-8 max-w-[660px] font-heading text-[48px] font-bold leading-[1.06] tracking-[-0.055em] text-white md:text-[66px]">
               Convert more used car enquiries into{" "}
-              <span className="text-brand-gold">appointments.</span>
+              <span className="text-brand-gold">appointments</span>
             </h1>
 
             <p className="mt-8 max-w-[580px] text-[19px] leading-[1.65] text-white/84">

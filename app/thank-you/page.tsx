@@ -12,7 +12,7 @@ export default function ThankYouPage() {
         </p>
 
         <h1 className="mt-6 max-w-3xl text-4xl font-bold tracking-[-0.04em] text-white md:text-6xl">
-          Thank you. We’ll be in touch shortly.
+          Thank you. We’ll be in touch shortly
         </h1>
 
         <p className="mt-6 max-w-2xl text-lg leading-8 text-brand-muted">

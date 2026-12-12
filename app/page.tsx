@@ -45,12 +45,12 @@ export default function HomePage() {
               </p>
 
               <h1 className="mt-3 font-heading text-[40px] sm:text-[55px] font-bold leading-[0.96] tracking-[-0.045em] text-white">
-                Smarter Decisions.
+                Smarter Decisions
                 <span
                   className="mt-2 block"
                   style={{ color: GOLD }}
                 >
-                  Higher Profits.
+                  Higher Profits
                 </span>
               </h1>
 
@@ -309,7 +309,7 @@ export default function HomePage() {
                 </div>
 
                 <h2 className="mt-3 text-[23px] font-bold">
-                  Better Data. Better Buys.
+                  Better Data. Better Buys
                 </h2>
 
                 <p className="mt-2 text-[12px] leading-[1.5] text-white/84">
@@ -532,7 +532,7 @@ export default function HomePage() {
                   <br />
                   opportunity <span className="text-[#F5B800]">to</span>
                   <br />
-                  <span className="text-[#F5B800]">retail sale.</span>
+                  <span className="text-[#F5B800]">retail sale</span>
                 </h2>
 
                 <p className="mt-5 max-w-[500px] text-[15px] leading-6 text-white/80">
@@ -781,9 +781,9 @@ export default function HomePage() {
             </div>
 
             <h2 className="mt-4 text-[38px] font-bold tracking-[-0.04em] text-white md:text-[50px]">
-              Powerful tools.{" "}
+              Powerful tools{" "}
               <span className="text-[#E5AD18]">
-                Flexible pricing.
+                Flexible pricing
               </span>
             </h2>
 

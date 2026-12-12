@@ -53,3 +53,44 @@ html {
   max-height: calc(100vh - 92px);
   max-height: calc(100dvh - 92px);
 }
+
+
+/* Highlight genuine disclosure controls, never static cards. */
+.disclosure-trigger, summary {
+  --disclosure-accent: var(--faq-accent, #F5B800);
+}
+summary.market-disclosure { --disclosure-accent: #00BDF2; }
+.disclosure-trigger:focus-visible, summary:focus-visible,
+button:not(:disabled):focus-visible, a[href]:focus-visible {
+  outline: 2px solid var(--disclosure-accent, #F5B800);
+  outline-offset: 3px;
+}
+.disclosure-trigger:focus-visible .disclosure-label {
+  color: var(--disclosure-accent);
+}
+@media (hover: hover) {
+  .disclosure-trigger:hover .disclosure-label {
+    color: var(--disclosure-accent);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  summary:hover {
+    text-decoration: underline;
+    text-decoration-color: var(--disclosure-accent);
+    text-underline-offset: 4px;
+  }
+  button:not(:disabled):hover, a[href]:hover {
+    filter: brightness(1.15);
+  }
+}
+
+.disclosure-trigger[aria-expanded="true"] .disclosure-label {
+  color: var(--disclosure-accent);
+}
+summary:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (hover: hover) {
+  summary:hover { color: var(--disclosure-accent); }
+}

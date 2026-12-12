@@ -58,7 +58,7 @@ export default function MarketPreview() {
         <div className={`${container} grid gap-10 py-14 md:py-16 lg:min-h-[500px] lg:grid-cols-[1.2fr_0.8fr] lg:items-end`}>
           <div>
             <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-[#00BDF2]">AutoSalesAI Market Intelligence</p>
-            <h2 id="market-preview-heading" className="mt-5 max-w-[760px] font-heading text-4xl font-bold leading-[1.06] tracking-[-0.045em] md:text-5xl lg:text-[56px]">Before the sale,<br /><span className="text-[#00BDF2]">there’s the buying decision.</span></h2>
+            <h2 id="market-preview-heading" className="mt-5 max-w-[760px] font-heading text-4xl font-bold leading-[1.06] tracking-[-0.045em] md:text-5xl lg:text-[56px]">Before the sale,<br /><span className="text-[#00BDF2]">there’s the buying decision</span></h2>
             <p className="mt-6 max-w-[650px] text-base leading-8 text-white/80">Strong customer conversations matter. So does choosing the stock those customers want to buy.</p>
             <p className="mt-4 max-w-[620px] text-sm leading-7 text-white/65">Market Intelligence brings acquisition, pricing, demand and risk into the assessment of a vehicle, helping independent dealers ask better questions before committing capital.</p>
             <div className="mt-7 flex flex-wrap gap-3">
@@ -76,7 +76,7 @@ export default function MarketPreview() {
 
       <div className={`${container} pb-14 pt-5 md:pb-16`}>
         <div className="grid gap-6 border-b border-white/10 pb-8 lg:grid-cols-2 lg:items-end">
-          <div><p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#00BDF2]">Five perspectives. One vehicle.</p><h3 className="mt-4 font-heading text-3xl font-bold leading-tight tracking-[-0.035em] md:text-4xl">Look beyond the asking price.</h3></div>
+          <div><p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#00BDF2]">Five perspectives. One vehicle.</p><h3 className="mt-4 font-heading text-3xl font-bold leading-tight tracking-[-0.035em] md:text-4xl">Look beyond the asking price</h3></div>
           <p className="text-sm leading-8 text-white/65">A competitive retail price is only part of the picture. An acquisition also needs to make sense against your preparation costs, buying limits, demand and appetite for risk.</p>
         </div>
 
@@ -100,7 +100,7 @@ export default function MarketPreview() {
             <Image src="/images/how-it-works/real-inventory.png" alt="" fill sizes="(min-width: 1280px) 390px, (min-width: 768px) 50vw, 100vw" className="-z-20 object-cover object-[30%_center]" />
             <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-[#020506] via-[#020506]/80 to-[#020506]/20" />
             <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#00BDF2]">Built around the dealer</p>
-            <h4 className="mt-4 font-heading text-2xl font-bold leading-tight tracking-[-0.03em]">The right stock starts with the right questions.</h4>
+            <h4 className="mt-4 font-heading text-2xl font-bold leading-tight tracking-[-0.03em]">The right stock starts with the right questions</h4>
             <p className="mt-4 text-sm leading-7 text-white/70">Explore the product and discuss the information, stock profile and commercial priorities that matter to your dealership.</p>
             <Link href="/market-intelligence" className={`mt-6 inline-flex min-h-11 items-center gap-2 self-start rounded text-sm font-bold text-[#00BDF2] ${focus}`}>See the platform overview<ArrowRight aria-hidden="true" size={17} /></Link>
           </article>
@@ -111,7 +111,7 @@ export default function MarketPreview() {
         <Image src="/images/how-it-works/how-it-works-hero.JPG" alt="" fill sizes="100vw" className="-z-20 object-cover" />
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[#020506]/95" />
         <div className={`${container} py-12 md:py-14`}>
-          <div className="flex flex-wrap items-end justify-between gap-5"><div><p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#00BDF2]">From information to action</p><h3 className="mt-4 font-heading text-2xl font-bold tracking-[-0.035em] md:text-3xl">A clearer route to your next decision.</h3></div><p className="max-w-[360px] text-xs leading-6 text-white/50">The assessment supports your judgement. It does not replace an inspection, a provenance check or your buying discipline.</p></div>
+          <div className="flex flex-wrap items-end justify-between gap-5"><div><p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#00BDF2]">From information to action</p><h3 className="mt-4 font-heading text-2xl font-bold tracking-[-0.035em] md:text-3xl">A clearer route to your next decision</h3></div><p className="max-w-[360px] text-xs leading-6 text-white/50">The assessment supports your judgement. It does not replace an inspection, a provenance check or your buying discipline.</p></div>
           <ol className="mt-8 grid gap-4 md:grid-cols-3">{workflow.map((step,index) => <li key={step.number} className="rounded-2xl border border-white/15 bg-[#080e11]/90 p-6"><div className="flex items-center justify-between"><span className="text-xs font-bold text-[#00BDF2]">{step.number}</span>{index < workflow.length - 1 && <MoveRight aria-hidden="true" size={20} className="text-white/25" />}</div><h4 className="mt-5 text-lg font-bold">{step.title}</h4><p className="mt-3 text-sm leading-7 text-white/65">{step.text}</p></li>)}</ol>
           <div className="mt-8 flex flex-col gap-5 rounded-2xl border border-[#00BDF2]/20 bg-[#00BDF2]/5 p-6 lg:flex-row lg:items-center lg:justify-between"><div className="flex items-start gap-3"><Check aria-hidden="true" size={21} className="mt-1 shrink-0 text-[#00BDF2]" /><p className="max-w-[750px] text-sm leading-7 text-white/70">Valuations, demand indicators, scores and margin projections are estimates. Check data coverage, condition, fees and assumptions before acting. Product scope and integrations are discussed for each deployment.</p></div><Link href="/market-intelligence" className={`inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-lg border border-[#00BDF2]/50 px-5 py-3 text-sm font-bold text-[#00BDF2] transition hover:bg-[#00BDF2]/10 ${focus}`}>Explore the product<ArrowRight aria-hidden="true" size={17}/></Link></div>
         </div>

@@ -146,7 +146,7 @@ export default function FAQSection() {
           <h2 className="mt-3 font-heading text-[36px] font-bold leading-[1.02] tracking-[-0.045em] text-white md:text-[48px] xl:text-[52px]">
             Clear answers for{" "}
             <span className="text-[#F5B800]">
-              independent dealers.
+              independent dealers
             </span>
           </h2>
 
@@ -201,9 +201,9 @@ export default function FAQSection() {
                       type="button"
                       onClick={() => toggleFAQ(index)}
                       aria-expanded={isOpen}
-                      className="flex min-h-[43px] w-full items-center justify-between gap-4 px-[14px] py-[9px] text-left"
+                      className="disclosure-trigger flex min-h-[43px] w-full items-center justify-between gap-4 px-[14px] py-[9px] text-left"
                     >
-                      <span className="text-[12px] font-semibold leading-[1.35] text-white md:text-[13px]">
+                      <span className="disclosure-label text-[12px] font-semibold leading-[1.35] text-white md:text-[13px]">
                         {faq.question}
                       </span>
 
