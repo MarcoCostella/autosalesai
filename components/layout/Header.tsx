@@ -39,7 +39,7 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-white/10 bg-black/95 backdrop-blur">
-      <div className="mx-auto flex h-[92px] max-w-[1440px] items-center justify-between min-[700px]:justify-center min-[1200px]:justify-between gap-5 px-5 md:px-8 min-[1200px]:h-[106px] min-[1400px]:px-12">
+      <div className="mx-auto flex h-[104px] max-w-[1440px] items-center justify-between min-[700px]:justify-center min-[1200px]:justify-between gap-5 px-5 md:px-8 min-[1200px]:h-[120px] min-[1400px]:px-12">
         <Link href="/" aria-label="AutoSalesAI home" className="relative flex shrink-0 items-center">
           <div className="absolute inset-0 rounded-full bg-brand-gold/10 blur-3xl" />
 
@@ -55,9 +55,9 @@ export default function Header() {
                 className="absolute left-[-8%] top-[-25%] h-auto w-[118%] max-w-none"
               />
             </span>
-            <span className="block text-center font-body text-[7px] font-medium uppercase leading-[1.15] tracking-[0.08em] text-white min-[1400px]:text-[8px]">
+            <span className="mt-2 block text-center font-body text-[7.5px] font-semibold uppercase leading-[1.4] tracking-[0.03em] text-white md:text-[9px] min-[1200px]:text-[8px] min-[1400px]:text-[10px]">
               <span className="block whitespace-nowrap">AI Sales Assistant &amp; Market Intelligence</span>
-              <span className="mt-0.5 block tracking-[0.22em]">For Car Dealers</span>
+              <span className="mt-1 block tracking-[0.22em]">For Car Dealers</span>
             </span>
           </span>
         </Link>
@@ -104,7 +104,7 @@ export default function Header() {
       </nav>
 
       {menuOpen && (
-        <div id="mobile-navigation" className="phone-navigation max-h-[calc(100dvh-92px)] overflow-y-auto overscroll-contain border-t border-white/10 bg-black px-5 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] min-[700px]:hidden">
+        <div id="mobile-navigation" className="phone-navigation max-h-[calc(100dvh-104px)] overflow-y-auto overscroll-contain border-t border-white/10 bg-black px-5 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] min-[700px]:hidden">
           <nav className="flex flex-col gap-2">
             {navigation.map(([label, href]) => href === "/ai-sales-assistant" ? <SalesAssistantNavigation key={href} mobile onNavigate={()=>setMenuOpen(false)} /> : (
               <Link
