@@ -35,6 +35,13 @@ export default function DemoForm({ contact = false }: { contact?: boolean }) {
     const form = event.currentTarget;
     const formData = new FormData();
     const values = new FormData(form);
+    if (!contact && !String(values.get("phone") || "").trim()) {
+      setError("Please enter your phone number so we can contact you about your demo.");
+      submitLock.current = false;
+      setIsSubmitting(false);
+      form.querySelector<HTMLInputElement>('input[name="phone"]')?.focus();
+      return;
+    }
     // Browser-side UX limits; Formspree must enforce service-side abuse controls.
     const limits: Record<string,number> = {name:120,dealership:160,website:2048,email:254,phone:40,stockVolume:40,chatProvider:120,message:3000,_gotcha:200};
     for (const [name,limit] of Object.entries(limits)) {
@@ -90,7 +97,7 @@ export default function DemoForm({ contact = false }: { contact?: boolean }) {
   }
 
   if(sent) return <div role="status" className="rounded-2xl border border-[#F5B800]/30 bg-[#10171c] p-8"><h2 className="text-2xl font-bold">Thank you for getting in touch</h2><p className="mt-4 text-sm leading-7 text-white/70">Your enquiry has been sent. We will reply using the contact details you provided.</p></div>;
- const requiredFields=contact?["name","email"]:["name","dealership","email"];
+ const requiredFields=contact?["name","email"]:["name","dealership","email","phone"];
  const shownFields=contact?fields.filter(([name])=>["name","dealership","email","phone"].includes(name)):fields;
  const control = "mt-2 min-h-12 w-full rounded-lg border border-white/20 bg-[#050b10] px-4 py-3 text-base text-white placeholder:text-white/30 outline-none transition focus:border-[#00BDF2] focus:ring-2 focus:ring-[#00BDF2]/15";
   const placeholders: Record<string,string> = {name:"Your full name",dealership:"Your dealership",website:"https://your-dealership.co.uk",email:"you@your-dealership.co.uk",phone:"Your preferred contact number",stockVolume:"e.g. 40 vehicles",chatProvider:"Provider name, or none"};
