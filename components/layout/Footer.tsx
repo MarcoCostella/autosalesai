@@ -15,7 +15,7 @@ const intelligenceLinks = [
   { label: "Auction Intelligence", href: "/market-intelligence#auction" },
   { label: "BCA Intelligence", href: "/market-intelligence/auctions" },
   { label: "Manheim Intelligence", href: "/market-intelligence/auctions" },
-  { label: "Acquisition Intelligence", href: "/market-intelligence#worked-example" },
+  { label: "Acquisition Intelligence", href: "/market-intelligence/buying-example" },
   { label: "Pricing Intelligence", href: "/market-intelligence#pricing" },
 ];
 
