@@ -41,7 +41,7 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-white/10 bg-black/95 backdrop-blur">
-      <div className="mx-auto flex h-[104px] max-w-[1440px] items-center justify-between min-[700px]:justify-center min-[1200px]:justify-between gap-5 px-5 md:px-8 min-[1200px]:h-[120px] min-[1400px]:px-12">
+      <div className="mx-auto flex min-h-[104px] max-w-[1440px] items-center justify-between min-[700px]:justify-center min-[1200px]:justify-between gap-5 px-5 py-3 md:px-8 min-[1200px]:min-h-[120px] min-[1400px]:px-12">
         <Link href="/" aria-label="AutoSalesAI home" className="relative flex shrink-0 items-center">
           <div className="absolute inset-0 rounded-full bg-brand-gold/10 blur-3xl" />
 
