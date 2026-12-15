@@ -27,7 +27,7 @@ const solutions = [
 
 export default function SolutionsSection() {
   return (
-    <section id="solutions" aria-labelledby="solutions-heading" className="relative overflow-hidden border-t border-white/10 bg-[#020506] py-16 md:py-20">
+    <section id="solutions" aria-labelledby="solutions-heading" className="scroll-mt-40 relative overflow-hidden border-t border-white/10 bg-[#020506] py-16 md:py-20">
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(245,184,0,0.07),transparent_65%)]" />
       <div className="relative mx-auto max-w-[1280px] px-6 md:px-8 xl:px-10">
         <div className="mx-auto max-w-[760px] text-center">
@@ -63,7 +63,7 @@ export default function SolutionsSection() {
           })}
         </div>
 
-        <section aria-labelledby="connected-workflow-heading" className="mt-8 overflow-hidden rounded-3xl border border-white/15 bg-gradient-to-br from-[#0d1a20] via-[#080e11] to-[#171507] p-5 md:mt-10 md:p-8">
+        <section id="connected-workflow" aria-labelledby="connected-workflow-heading" className="scroll-mt-40 mt-8 overflow-hidden rounded-3xl border border-white/15 bg-gradient-to-br from-[#0d1a20] via-[#080e11] to-[#171507] p-5 md:mt-10 md:p-8">
           <div className="grid gap-4 lg:grid-cols-[1fr_0.8fr] lg:items-end"><div><p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#49d7ff]">One connected workflow</p><h3 id="connected-workflow-heading" className="mt-3 max-w-[600px] font-heading text-3xl font-bold leading-tight tracking-[-0.04em] text-white md:text-4xl">From the right stock<br/><span className="text-[#F5B800]">to the next conversation</span></h3></div><p className="max-w-[460px] text-sm leading-7 text-white/60">Bring the buying decision, retail position and customer enquiry into one clearer journey. Each stage gives your team a stronger starting point for the next.</p></div>
           <ol className="mt-7 grid list-none gap-5 md:grid-cols-3">{[
             {title:"Buy the right stock",eyebrow:"A considered acquisition",image:"/images/how-it-works/feature-auction-intelligence.JPG",text:"Assess the vehicle, market context and costs before committing capital. Focus on stock that fits your forecourt and buying criteria.",output:"A clearer shortlist and buying limit",href:"/market-intelligence#auction",action:"Explore the buying picture",colour:"#49d7ff"},
