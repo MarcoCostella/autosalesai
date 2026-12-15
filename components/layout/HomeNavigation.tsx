@@ -23,7 +23,7 @@ export default function HomeNavigation({ mobile = false, onNavigate }: { mobile?
       <button type="button" aria-label="Home submenu" aria-expanded={open} aria-controls={panelId} onClick={()=>setOpen(value=>!value)} className="flex min-h-11 min-w-8 items-center justify-center rounded text-[#ffffff] hover:bg-[#ffffff]/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#ffffff]"><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.8" className={"h-3.5 w-3.5 "+(open ? "rotate-180" : "")}><path d="m5 7.5 5 5 5-5" strokeLinecap="round" strokeLinejoin="round"/></svg></button>
     </div>
     {open && <nav id={panelId} aria-label="Home sections" className={mobile ? "border-t border-[#ffffff]/20 bg-[#10171b] p-2" : "absolute left-0 top-full z-50 mt-1 w-64 rounded-xl border border-[#ffffff]/30 bg-[#10171b] p-2 shadow-2xl"}>
-      {[['Platform Overview','/platform-overview'],['How It Works','/how-it-works'],['FAQs','/faqs']].map(([label,href])=><Link key={href} href={href} onClick={navigate} className="block rounded-lg px-4 py-3 text-xs font-semibold text-white hover:bg-white/10 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-white">{label}</Link>)}
+      {[['Platform Overview','/platform-overview'],['How It Works','/how-it-works'],['Solutions & Pricing','/pricing'],['FAQs','/faqs']].map(([label,href])=><Link key={href} href={href} onClick={navigate} className="block rounded-lg px-4 py-3 text-xs font-semibold text-white hover:bg-white/10 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-white">{label}</Link>)}
 
     </nav>}
   </div>;
