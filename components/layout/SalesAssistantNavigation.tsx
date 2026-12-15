@@ -24,6 +24,7 @@ export default function SalesAssistantNavigation({ mobile = false, onNavigate }:
     </div>
     {open && <nav id={panelId} aria-label="AI Sales Assistant sections" className={mobile ? "border-t border-[#F5B800]/20 bg-[#10171b] p-2" : "absolute left-0 top-full z-50 mt-1 w-64 rounded-xl border border-[#F5B800]/30 bg-[#10171b] p-2 shadow-2xl"}>
       <Link href="/ai-sales-assistant" onClick={navigate} className="block rounded-lg px-4 py-3 text-xs font-semibold text-white hover:bg-white/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F5B800]">Assistant overview<span className="mt-1 block text-[10px] font-normal leading-5 text-white/50">Explore the assistant and guided demo</span></Link>
+      <Link href="/ai-sales-assistant/dealer-platform" onClick={navigate} className="block rounded-lg px-4 py-3 text-xs font-semibold text-[#F5B800] hover:bg-[#F5B800]/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F5B800]">Dealer platform<span className="mt-1 block text-[10px] font-normal leading-5 text-white/50">Explore your dealership workspace</span></Link>
       <Link href="/case-studies/the-dealership" onClick={navigate} className="block rounded-lg px-4 py-3 text-xs font-semibold text-[#F5B800] hover:bg-[#F5B800]/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F5B800]">Customer implementation<span className="mt-1 block text-[10px] font-normal leading-5 text-white/50">The Dealership: rollout and owner feedback</span></Link>
     </nav>}
   </div>;

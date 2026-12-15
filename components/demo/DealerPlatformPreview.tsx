@@ -16,9 +16,9 @@ const metrics = [
 ];
 
 export default function DealerPlatformPreview() {
-  return <section id="dealer-platform" aria-labelledby="dealer-platform-heading" className="mt-16 scroll-mt-40 border-t border-white/10 pt-14 md:mt-20 md:pt-16">
+  return <section id="dealer-platform" aria-labelledby="dealer-platform-heading" className="scroll-mt-40">
     <div className="mb-8 grid gap-6 lg:grid-cols-2 lg:items-end">
-      <div><p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#F5B800]">Your dealership workspace</p><h2 id="dealer-platform-heading" className="mt-4 font-heading text-3xl font-bold leading-tight tracking-[-0.04em] text-white md:text-4xl">A confident assistant<br/><span className="text-[#F5B800]">A more connected dealership</span></h2></div>
+      <div><p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#F5B800]">Your dealership workspace</p><h1 id="dealer-platform-heading" className="mt-4 font-heading text-3xl font-bold leading-tight tracking-[-0.04em] text-white md:text-4xl">A confident assistant<br/><span className="text-[#F5B800]">A more connected dealership</span></h1></div>
       <p className="text-sm leading-7 text-white/65">The dealer platform brings your assistant, stock, knowledge and customer conversations into one workspace. See the overview your team uses to understand what needs attention and keep the assistant up to date.</p>
     </div>
     <div className="overflow-hidden rounded-2xl border border-[#F5B800]/40 shadow-[0_24px_70px_rgba(0,0,0,0.35)]">
