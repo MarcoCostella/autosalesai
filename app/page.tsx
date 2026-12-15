@@ -2,8 +2,6 @@ import PricingPlans from "@/components/homepage/PricingPlans";
 import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
-import SolutionsSection from "@/components/homepage/SolutionsSection";
-import FAQSection from "@/components/homepage/FAQSection";
 import PlatformTicker from "@/components/homepage/PlatformTicker";
 
 const GOLD = "#F5B800";
@@ -969,7 +967,6 @@ export default function HomePage() {
 
         </div>
       </section>
-      <FAQSection />
 
       {/* =========================================================
           UK AUTOMOTIVE ECOSYSTEM — PREMIUM
@@ -1145,7 +1142,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-      <SolutionsSection />
     </main>
   );
 }

@@ -22,7 +22,7 @@ const intelligenceLinks = [
 const resourceLinks = [
   { label: "Dealer Guides", href: "/guides" },
   { label: "Case Studies", href: "/case-studies" },
-  { label: "FAQs", href: "/#faq" },
+  { label: "FAQs", href: "/faqs" },
   { label: "Market Analysis", href: "/market-intelligence/analytics" },
 ];
 

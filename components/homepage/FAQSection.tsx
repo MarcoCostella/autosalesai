@@ -143,12 +143,12 @@ export default function FAQSection() {
             Frequently Asked Questions
           </p>
 
-          <h2 className="mt-3 font-heading text-[36px] font-bold leading-[1.02] tracking-[-0.045em] text-white md:text-[48px] xl:text-[52px]">
+          <h1 className="mt-3 font-heading text-[36px] font-bold leading-[1.02] tracking-[-0.045em] text-white md:text-[48px] xl:text-[52px]">
             Clear answers for{" "}
             <span className="text-[#F5B800]">
               independent dealers
             </span>
-          </h2>
+          </h1>
 
           <p className="mx-auto mt-4 max-w-[720px] text-[14px] leading-6 text-white/85 md:text-[15px]">
             Find quick answers to the most common questions about AutoSalesAI,
